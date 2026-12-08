@@ -24,7 +24,7 @@ export default function Gallery({ images, name }: { images: Img[]; name: string 
   };
 
   return (
-    <div className="md:grid md:grid-cols-[88px_1fr] md:gap-4">
+    <div className="md:grid md:grid-cols-[88px_minmax(0,1fr)] md:gap-4">
       {images.length > 1 && (
         <div className="hidden md:flex md:flex-col gap-3 order-first">
           {images.map((im, i) => (
@@ -42,7 +42,7 @@ export default function Gallery({ images, name }: { images: Img[]; name: string 
         </div>
       )}
 
-      <div>
+      <div className="min-w-0">
         <div
           ref={track}
           onScroll={onScroll}
