@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { FileText, Menu, X } from "lucide-react";
 import Logo from "./Logo";
 import { NAV } from "@/data/site";
 
@@ -29,11 +29,11 @@ export default function Header() {
 
       <header className="sticky top-0 z-40 bg-white border-b border-line">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="grid grid-cols-3 items-center h-16">
+          <div className="grid grid-cols-[44px_minmax(0,1fr)_44px] md:grid-cols-3 items-center h-16 gap-2">
             <div>
               <button
                 type="button"
-                className="md:hidden -ml-2 p-2"
+                className="md:hidden -ml-2 h-11 w-11 flex items-center justify-center"
                 aria-label="Open menu"
                 aria-expanded={open}
                 onClick={() => setOpen(true)}
@@ -41,13 +41,20 @@ export default function Header() {
                 <Menu size={22} />
               </button>
             </div>
-            <div className="text-center">
+            <div className="text-center min-w-0">
               <Logo />
             </div>
-            <div className="text-right">
+            <div className="flex justify-end">
               <Link
                 href="/quote"
-                className="inline-block bg-ink text-white border border-ink px-4 md:px-6 py-2.5 text-[0.6875rem] font-bold uppercase tracking-[0.08em] hover:bg-white hover:text-ink transition-colors"
+                aria-label="Get a quote"
+                className="md:hidden -mr-2 h-11 w-11 flex items-center justify-center"
+              >
+                <FileText size={22} />
+              </Link>
+              <Link
+                href="/quote"
+                className="hidden md:inline-block bg-ink text-white border border-ink px-6 py-2.5 text-[0.6875rem] font-bold uppercase tracking-[0.08em] hover:bg-white hover:text-ink transition-colors"
               >
                 Get a quote
               </Link>

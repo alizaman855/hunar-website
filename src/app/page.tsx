@@ -35,16 +35,16 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-ink text-white">
+      <section className="relative flex min-h-[78svh] items-end bg-ink text-white md:min-h-0 md:block">
         <AppImage
           img={img("/images/site/hero.webp")}
           alt="Craftsmen at work in a Sialkot workshop"
           priority
           sizes="100vw"
-          className="absolute inset-0 h-full w-full object-cover object-[75%_center]"
+          className="absolute inset-0 h-full w-full object-cover object-[72%_35%] md:object-[75%_center]"
         />
-        <div className="absolute inset-0 bg-black/20" />
-        <Container className="relative py-28 md:py-44">
+        <div className="absolute inset-0 bg-black/35 md:bg-black/20" />
+        <Container className="relative w-full pt-40 pb-12 [text-shadow:0_1px_14px_rgba(0,0,0,0.7)] md:py-44 md:[text-shadow:none]">
           <p className="label text-gold">Hunar · Sialkot, Pakistan</p>
           <h1 className="mt-5 max-w-3xl text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-tight uppercase">
             Handcrafted in Sialkot. Your brand, our craft.
