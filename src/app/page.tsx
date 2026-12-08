@@ -41,9 +41,9 @@ export default function HomePage() {
           alt="Craftsmen at work in a Sialkot workshop"
           priority
           sizes="100vw"
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-cover object-[75%_center]"
         />
-        <div className="absolute inset-0 bg-black/45" />
+        <div className="absolute inset-0 bg-black/20" />
         <Container className="relative py-28 md:py-44">
           <p className="label text-gold">Hunar · Sialkot, Pakistan</p>
           <h1 className="mt-5 max-w-3xl text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-tight uppercase">

@@ -31,12 +31,13 @@ for (const file of walk(imagesDir)) {
 
   const base = file.slice(0, -ext.length);
   const out = base + ".webp";
-  const info = await sharp(file).metadata();
+  const input = fs.readFileSync(file); // read into memory so the file is never locked while we overwrite it
+  const info = await sharp(input).metadata();
   const needsWork = ext !== ".webp" || (info.width ?? 0) > MAX_WIDTH;
 
   let finalFile = file;
   if (needsWork) {
-    const buf = await sharp(file)
+    const buf = await sharp(input)
       .rotate() // respect EXIF orientation
       .resize({ width: MAX_WIDTH, withoutEnlargement: true })
       .webp({ quality: QUALITY })
@@ -48,8 +49,9 @@ for (const file of walk(imagesDir)) {
     console.log("optimised", path.relative(root, out));
   }
 
-  const { width, height } = await sharp(finalFile).metadata();
-  const blur = await sharp(finalFile)
+  const finalBuf = fs.readFileSync(finalFile);
+  const { width, height } = await sharp(finalBuf).metadata();
+  const blur = await sharp(finalBuf)
     .resize({ width: 16 })
     .webp({ quality: 40 })
     .toBuffer();
