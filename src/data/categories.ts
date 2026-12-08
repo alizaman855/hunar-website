@@ -1,0 +1,81 @@
+export type CategorySlug = "fight-gear" | "leather" | "instruments";
+
+export type Category = {
+  slug: CategorySlug;
+  name: string;
+  tagline: string;
+  intro: string;
+  /** Short line for the home page tile */
+  tileText: string;
+  tileImage: string;
+  bannerImage: string;
+  metaTitle: string;
+  metaDescription: string;
+  /** Product types we make in this line (shown on the page even before products are added) */
+  range: string[];
+};
+
+export const categories: Category[] = [
+  {
+    slug: "fight-gear",
+    name: "Fight Gear",
+    tagline: "Built for the ring, the mat and the gym floor.",
+    intro:
+      "Boxing, Muay Thai and MMA gloves, shin guards, hand wraps, fight shorts, BJJ gis and rash guards — made in Sialkot and finished with your branding. Low MOQ, samples first.",
+    tileText: "Gloves, shorts, gis & more",
+    tileImage: "/images/site/tile-fight-gear.webp",
+    bannerImage: "/images/site/banner-fight-gear.webp",
+    metaTitle: "Custom Boxing Gloves Manufacturer | Hunar Sialkot",
+    metaDescription:
+      "Private-label boxing gloves, Muay Thai gloves, MMA gear, shin guards, fight shorts and BJJ gis made in Sialkot, Pakistan. Low MOQ, samples first, worldwide shipping.",
+    range: [
+      "Boxing gloves",
+      "Muay Thai gloves",
+      "MMA gloves",
+      "Junior gloves",
+      "Shin guards",
+      "Hand wraps",
+      "Thai / fight shorts",
+      "BJJ gis",
+      "Rash guards",
+    ],
+  },
+  {
+    slug: "leather",
+    name: "Leather",
+    tagline: "Real leather, cut and stitched by hand.",
+    intro:
+      "Biker, bomber and classic leather jackets plus leather gloves, made to your pattern, trims and labels. Ideal for fashion brands and boutiques that want a small first run.",
+    tileText: "Jackets & leather gloves",
+    tileImage: "/images/site/tile-leather.webp",
+    bannerImage: "/images/site/banner-leather.webp",
+    metaTitle: "Custom Leather Jackets & Gloves Manufacturer | Hunar Sialkot",
+    metaDescription:
+      "Private-label leather jackets (biker, bomber, classic) and leather gloves made in Sialkot, Pakistan. Custom labels, low MOQ and worldwide shipping.",
+    range: ["Biker jackets", "Bomber jackets", "Classic jackets", "Leather gloves"],
+  },
+  {
+    slug: "instruments",
+    name: "Instruments",
+    tagline: "Precision tools for stylists, artists and clinics.",
+    intro:
+      "Barber scissors, thinning shears, eyelash extension tweezers, beauty tools and dental instruments — precision-finished and laser-engraved with your brand.",
+    tileText: "Scissors, tweezers & tools",
+    tileImage: "/images/site/tile-instruments.webp",
+    bannerImage: "/images/site/banner-instruments.webp",
+    metaTitle: "Private Label Lash Tweezers & Barber Scissors | Hunar Sialkot",
+    metaDescription:
+      "Private-label eyelash extension tweezers, barber scissors, thinning shears, beauty tools and dental instruments made in Sialkot, Pakistan. Laser-engraved branding, low MOQ.",
+    range: [
+      "Barber scissors",
+      "Thinning shears",
+      "Eyelash extension tweezers",
+      "Beauty tools",
+      "Dental instruments",
+    ],
+  },
+];
+
+export function getCategory(slug: string) {
+  return categories.find((c) => c.slug === slug);
+}

@@ -1,0 +1,186 @@
+import type { CategorySlug } from "./categories";
+
+export type Product = {
+  slug: string; // url: /product/<slug>
+  name: string;
+  category: CategorySlug;
+  type: string; // e.g. "Boxing gloves" (used for filter chips)
+  description: string;
+  options: string[]; // sizes, materials, colors, branding
+  moq?: string; // e.g. "50 pairs" — shows [PLACEHOLDER] if empty
+  images: string[]; // 1–6 paths under /images/<category>/ (first = main)
+  featured?: boolean; // show on home page
+};
+
+/**
+ * EDIT THIS FILE TO ADD PRODUCTS.
+ * Image convention: /images/<category>/<slug>-main.webp, -side, -detail, -branding
+ * (see public/images/README.md). Run `npm run optimize-images` after adding photos.
+ * All photos below are PLACEHOLDERS — replace them with your own.
+ */
+export const products: Product[] = [
+  // ---------- FIGHT GEAR ----------
+  {
+    slug: "olive-leather-boxing-gloves",
+    name: "Olive Leather Boxing Gloves",
+    category: "fight-gear",
+    type: "Boxing gloves",
+    description:
+      "Training and sparring gloves in olive leather with multi-layer foam padding and a secure wrist closure. Made in Sialkot and finished with your logo, colours and packaging.",
+    options: ["8 / 10 / 12 / 14 / 16 oz", "Genuine or premium synthetic leather", "Velcro or lace-up", "Custom logo & colours"],
+    images: [
+      "/images/fight-gear/olive-leather-boxing-gloves-main.webp",
+      "/images/fight-gear/olive-leather-boxing-gloves-side.webp",
+      "/images/fight-gear/olive-leather-boxing-gloves-detail.webp",
+      "/images/fight-gear/olive-leather-boxing-gloves-branding.webp",
+    ],
+    featured: true,
+  },
+  {
+    slug: "red-black-boxing-gloves",
+    name: "Red & Black Boxing Gloves",
+    category: "fight-gear",
+    type: "Boxing gloves",
+    description:
+      "Classic two-tone boxing gloves for gyms and clubs. Durable stitching, breathable palm and a comfortable fit for daily training.",
+    options: ["10 / 12 / 14 / 16 oz", "Leather or synthetic", "Velcro closure", "Embroidery, print or embossing"],
+    images: [
+      "/images/fight-gear/red-black-boxing-gloves-main.webp",
+      "/images/fight-gear/red-black-boxing-gloves-side.webp",
+      "/images/fight-gear/red-black-boxing-gloves-detail.webp",
+      "/images/fight-gear/red-black-boxing-gloves-branding.webp",
+    ],
+  },
+  {
+    slug: "muay-thai-fight-shorts",
+    name: "Muay Thai Fight Shorts",
+    category: "fight-gear",
+    type: "Fight shorts",
+    description:
+      "Lightweight satin Thai shorts with a wide waistband and side splits for full kick range. Sublimation or embroidery with your design.",
+    options: ["S – XXL", "Satin or microfibre", "Sublimation / embroidery", "Custom waistband"],
+    images: [
+      "/images/fight-gear/muay-thai-fight-shorts-main.webp",
+      "/images/fight-gear/muay-thai-fight-shorts-side.webp",
+      "/images/fight-gear/muay-thai-fight-shorts-detail.webp",
+      "/images/fight-gear/muay-thai-fight-shorts-branding.webp",
+    ],
+  },
+
+  // ---------- LEATHER ----------
+  {
+    slug: "classic-leather-biker-jacket",
+    name: "Classic Leather Biker Jacket",
+    category: "leather",
+    type: "Leather jackets",
+    description:
+      "A timeless asymmetric-zip biker jacket in soft genuine leather with quilted lining. Your pattern, your labels, your hardware — or choose from our standard block.",
+    options: ["XS – XXL, made-to-measure available", "Cow, sheep or goat leather", "Black / brown / custom colour", "Custom labels & hardware"],
+    images: [
+      "/images/leather/classic-leather-biker-jacket-main.webp",
+      "/images/leather/classic-leather-biker-jacket-side.webp",
+      "/images/leather/classic-leather-biker-jacket-detail.webp",
+      "/images/leather/classic-leather-biker-jacket-branding.webp",
+    ],
+    featured: true,
+  },
+  {
+    slug: "leather-bomber-jacket",
+    name: "Leather Bomber Jacket",
+    category: "leather",
+    type: "Leather jackets",
+    description:
+      "Clean-lined bomber with ribbed cuffs and hem, zip front and a soft inner lining. A strong staple for streetwear and fashion labels.",
+    options: ["S – XXL", "Lambskin or cowhide", "Custom colours", "Woven labels & embossing"],
+    images: [
+      "/images/leather/leather-bomber-jacket-main.webp",
+      "/images/leather/leather-bomber-jacket-side.webp",
+      "/images/leather/leather-bomber-jacket-detail.webp",
+      "/images/leather/leather-bomber-jacket-branding.webp",
+    ],
+  },
+  {
+    slug: "leather-driving-gloves",
+    name: "Leather Driving Gloves",
+    category: "leather",
+    type: "Leather gloves",
+    description:
+      "Soft, close-fitting leather gloves with a snug wrist. Available lined or unlined, with your brand label or embossing.",
+    options: ["S – XL", "Sheepskin / goatskin", "Lined or unlined", "Custom logo & packaging"],
+    images: [
+      "/images/leather/leather-driving-gloves-main.webp",
+      "/images/leather/leather-driving-gloves-side.webp",
+      "/images/leather/leather-driving-gloves-detail.webp",
+      "/images/leather/leather-driving-gloves-branding.webp",
+    ],
+  },
+
+  // ---------- INSTRUMENTS ----------
+  {
+    slug: "rose-gold-eyelash-extension-tweezers-set",
+    name: "Rose Gold Eyelash Extension Tweezers Set",
+    category: "instruments",
+    type: "Eyelash tweezers",
+    description:
+      "Precision-aligned stainless steel tweezers in a rose gold finish for isolation and volume lashing. Supplied as a set in a branded case, with your logo laser-engraved.",
+    options: ["Straight / curved / volume tips", "Rose gold, silver or black finish", "Laser-engraved logo", "Branded case or pouch"],
+    images: [
+      "/images/instruments/rose-gold-eyelash-extension-tweezers-set-main.webp",
+      "/images/instruments/rose-gold-eyelash-extension-tweezers-set-side.webp",
+      "/images/instruments/rose-gold-eyelash-extension-tweezers-set-detail.webp",
+      "/images/instruments/rose-gold-eyelash-extension-tweezers-set-branding.webp",
+    ],
+    featured: true,
+  },
+  {
+    slug: "professional-barber-scissors",
+    name: "Professional Barber Scissors",
+    category: "instruments",
+    type: "Barber scissors",
+    description:
+      "Razor-sharp, hand-finished hairdressing scissors with an ergonomic offset handle. Laser engrave your brand on the blade or shank.",
+    options: ["5.5\" / 6\" / 6.5\"", "Stainless steel", "Matte, mirror or coloured finish", "Laser-engraved logo"],
+    images: [
+      "/images/instruments/professional-barber-scissors-main.webp",
+      "/images/instruments/professional-barber-scissors-side.webp",
+      "/images/instruments/professional-barber-scissors-detail.webp",
+      "/images/instruments/professional-barber-scissors-branding.webp",
+    ],
+    featured: true,
+  },
+  {
+    slug: "hair-thinning-shears",
+    name: "Hair Thinning Shears",
+    category: "instruments",
+    type: "Thinning shears",
+    description:
+      "Smooth-action thinning shears with fine teeth for blending and texturising. Finished to your specification and branded for your salon or label.",
+    options: ["5.5\" / 6\"", "28 / 30 / 40 teeth", "Stainless steel", "Laser-engraved logo"],
+    images: [
+      "/images/instruments/hair-thinning-shears-main.webp",
+      "/images/instruments/hair-thinning-shears-side.webp",
+      "/images/instruments/hair-thinning-shears-detail.webp",
+      "/images/instruments/hair-thinning-shears-branding.webp",
+    ],
+  },
+];
+
+export function getProduct(slug: string) {
+  return products.find((p) => p.slug === slug);
+}
+
+export function getProductsByCategory(category: CategorySlug) {
+  return products.filter((p) => p.category === category);
+}
+
+export function getFeaturedProducts() {
+  return products.filter((p) => p.featured);
+}
+
+export function getRelatedProducts(product: Product, limit = 4) {
+  const same = products.filter((p) => p.slug !== product.slug && p.category === product.category);
+  const sameType = same.filter((p) => p.type === product.type);
+  const rest = same.filter((p) => p.type !== product.type);
+  const others = products.filter((p) => p.slug !== product.slug && p.category !== product.category);
+  return [...sameType, ...rest, ...others].slice(0, limit);
+}
