@@ -35,7 +35,7 @@ export default async function CategoryPage({ params }: { params: Promise<Params>
   return (
     <>
       {c.bannerStyle === "light-photo" ? (
-        <LightPhotoBanner eyebrow={c.tagline} title={c.name} text={c.intro} image={c.bannerImage} alt={`${c.name}: boxing gloves, shin guards and hand wraps on a gym rack`} />
+        <LightPhotoBanner eyebrow={c.tagline} title={c.name} text={c.intro} image={c.bannerImage} alt={c.bannerAlt ?? c.name} />
       ) : (
         <PageBanner eyebrow={c.tagline} title={c.name} text={c.intro} />
       )}

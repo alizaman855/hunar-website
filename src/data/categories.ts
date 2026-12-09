@@ -11,6 +11,7 @@ export type Category = {
   bannerImage: string;
   /** "light-photo": bright photo banner, dark text on the left, no overlay */
   bannerStyle?: "light-photo";
+  bannerAlt?: string;
   metaTitle: string;
   metaDescription: string;
   /** Product types we make in this line (shown on the page even before products are added) */
@@ -32,6 +33,7 @@ export const categories: Category[] = [
     tileImage: "/images/site/tile-fight-gear.webp",
     bannerImage: "/images/fight-gear.webp",
     bannerStyle: "light-photo",
+    bannerAlt: "Boxing gloves, shin guards and hand wraps on a gym rack",
     metaTitle: "Custom Boxing Gloves Manufacturer | Hunar Sialkot",
     metaDescription:
       "Private-label boxing gloves, Muay Thai gloves, MMA gear, shin guards, fight shorts and BJJ gis made in Sialkot, Pakistan. Low MOQ, samples first, worldwide shipping.",
@@ -56,7 +58,9 @@ export const categories: Category[] = [
       "Barber scissors, thinning shears, eyelash extension tweezers, beauty tools and dental instruments — precision-finished and laser-engraved with your brand.",
     tileText: "Scissors, tweezers & tools",
     tileImage: "/images/site/tile-instruments.webp",
-    bannerImage: "/images/site/banner-instruments.webp",
+    bannerImage: "/images/instruments.webp",
+    bannerStyle: "light-photo",
+    bannerAlt: "Barber scissors, thinning shears, lash tweezers and nippers on a shelf",
     metaTitle: "Private Label Lash Tweezers & Barber Scissors | Hunar Sialkot",
     metaDescription:
       "Private-label eyelash extension tweezers, barber scissors, thinning shears, beauty tools and dental instruments made in Sialkot, Pakistan. Laser-engraved branding, low MOQ.",

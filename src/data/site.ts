@@ -21,8 +21,8 @@ export function whatsappLink(message: string) {
 
 export const NAV = [
   { href: "/fight-gear", label: "Fight Gear" },
-  { href: "/leather", label: "Leather" },
   { href: "/instruments", label: "Instruments" },
+  { href: "/leather", label: "Leather" },
   { href: "/private-label", label: "Private Label" },
   { href: "/about", label: "About" },
 ] as const;
