@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import AppImage from "@/components/AppImage";
 import { ButtonLink } from "@/components/Button";
-import { Container, SectionHeading } from "@/components/Section";
+import { Container, LightPhotoBanner, SectionHeading } from "@/components/Section";
 import { PLACEHOLDER } from "@/data/site";
 import { img } from "@/lib/images";
 
@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   description:
     "Hunar is a family of workshops in Sialkot, Pakistan making private-label fight gear, leather goods and professional instruments for brands worldwide.",
   alternates: { canonical: "/about" },
+  openGraph: { images: ["/images/about.webp"] },
 };
 
 const why = [
@@ -24,20 +25,12 @@ const why = [
 export default function AboutPage() {
   return (
     <>
-      <section className="relative bg-ink text-white">
-        <AppImage
-          img={img("/images/site/about-banner.webp")}
-          alt="The Hunar workshop in Sialkot"
-          priority
-          sizes="100vw"
-          className="absolute inset-0 h-full w-full object-cover"
-        />
-        <div className="absolute inset-0 bg-black/45" />
-        <Container className="relative py-24 md:py-36 text-center">
-          <p className="label text-gold">About Hunar</p>
-          <h1 className="mt-4 text-3xl md:text-6xl font-extrabold uppercase tracking-tight">Made by hand in Sialkot</h1>
-        </Container>
-      </section>
+      <LightPhotoBanner
+        eyebrow="About Hunar"
+        title="Made by hand in Sialkot"
+        image="/images/about.webp"
+        alt="A leather workbench in the Hunar workshop with a folded jacket, leather roll, tools and scissors"
+      />
 
       <section className="py-16 md:py-24">
         <Container className="grid gap-12 md:grid-cols-2">

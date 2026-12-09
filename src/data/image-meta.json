@@ -1,4 +1,9 @@
 {
+ "/images/about.webp": {
+  "w": 1600,
+  "h": 688,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoQAAcAA4BaJZAAAWUNiQAA/vU9pUlMZ+xWU4e2LFHNxgoA1VS7Dgu/DpesR4m3tYbxKIEj+ferq7rwdQAAAA=="
+ },
  "/images/fight-gear.webp": {
   "w": 1600,
   "h": 686,
@@ -253,11 +258,6 @@
   "w": 1600,
   "h": 1000,
   "blur": "data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoQAAoAA4BaJaQAA3AA/u+oAAA="
- },
- "/images/site/about-banner.webp": {
-  "w": 1600,
-  "h": 1000,
-  "blur": "data:image/webp;base64,UklGRigAAABXRUJQVlA4IBwAAAAwAQCdASoQAAoAA4BaJaQAA3AA/vCFjBgVYAAA"
  },
  "/images/site/hero.webp": {
   "w": 1600,
