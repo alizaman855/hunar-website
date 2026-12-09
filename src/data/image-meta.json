@@ -279,19 +279,19 @@
   "h": 1000,
   "blur": "data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoQAAoAA4BaJaQAA3AA/u+oAAA="
  },
- "/images/site/tile-fight-gear.webp": {
+ "/images/tile-fight-gear.webp": {
   "w": 1200,
-  "h": 1500,
-  "blur": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACwAgCdASoQABQAPu1iqk2ppaQiMAgBMB2JaQAAeyAA/u1oAAA="
+  "h": 1499,
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwAwCdASoQABQAPu1iqU2ppaQiMAgBMB2JQAAKS6izMnguwIdVTAD+CZTyQ8YOF2qx1Dqo7y6x005t6USsukF7Wt8r5+p0orQpUQ5rXMeo3vOHMl40Ys75WgE3RV5hEcEMU9ptat99QrdXgpvppKkuU4nWTf2Uz0lyBR9O655xiFAHaaUTxHITnEGAAA=="
  },
- "/images/site/tile-instruments.webp": {
+ "/images/tile-instruments.webp": {
   "w": 1200,
-  "h": 1500,
-  "blur": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACwAgCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQAAeyAA/u1oAAA="
+  "h": 1499,
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JZACdACPRgwVHAwFXtbaIAM3aw7ITiDL4/EjcA0KwqJmxjF3WEMB53hpvBy411B26vvsnwa03YzPPuL4M93uXK1Hyr2REK7T72ywqcniD6iWY6F8GMJqEAAA="
  },
- "/images/site/tile-leather.webp": {
+ "/images/tile-leather.webp": {
   "w": 1200,
-  "h": 1500,
-  "blur": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACwAgCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQAAeyAA/u1oAAA="
+  "h": 1499,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoQABQAPu1iqU2ppaOiMAgBMB2JZAC7L1yBQw4TqSCF3n4gbgAA/u3OIlS+biQJBby4HZUSO9r57mQzejEsqWBa9HTCKNOn2/EfYUtesvPdmL00d/LUoQmFwivhvZB4+SXzsXftMoqOl/8qRez3QfoNsKfdGLf7Irfdo7IHZCPAAA=="
  }
 }

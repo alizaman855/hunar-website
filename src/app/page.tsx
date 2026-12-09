@@ -63,19 +63,21 @@ export default function HomePage() {
           <SectionHeading eyebrow="Our range" title="Three product lines. One workshop city." center />
           <div className="mt-12 grid gap-4 md:grid-cols-3">
             {categories.map((c) => (
-              <Link key={c.slug} href={`/${c.slug}`} className="group relative block aspect-[4/5] overflow-hidden bg-soft">
-                <AppImage
-                  img={img(c.tileImage)}
-                  alt={c.name}
-                  sizes="(min-width: 768px) 33vw, 100vw"
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-white/95 p-5 md:p-6 flex items-end justify-between">
+              <Link key={c.slug} href={`/${c.slug}`} className="group block">
+                <div className="relative aspect-[4/5] overflow-hidden bg-soft">
+                  <AppImage
+                    img={img(c.tileImage)}
+                    alt={`${c.name}: ${c.tileText}`}
+                    sizes="(min-width: 768px) 33vw, 100vw"
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                </div>
+                <div className="flex items-end justify-between pt-5">
                   <div>
                     <h3 className="text-lg md:text-xl font-extrabold uppercase tracking-[0.08em]">{c.name}</h3>
                     <p className="mt-1 text-sm text-mute">{c.tileText}</p>
                   </div>
-                  <ArrowRight size={20} className="transition-transform group-hover:translate-x-1" />
+                  <ArrowRight size={20} className="mb-1 transition-transform group-hover:translate-x-1" />
                 </div>
               </Link>
             ))}

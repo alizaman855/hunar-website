@@ -38,7 +38,7 @@ Each of these needs `-main`, `-side`, `-detail`, `-branding`:
 | File | Size | Use |
 |------|------|-----|
 | `hero.webp` | 1600x1000+ landscape | Home hero (dark/mid-tone works best; text overlays it) |
-| `tile-fight-gear.webp`, `tile-leather.webp`, `tile-instruments.webp` | 4:5 portrait | Home category tiles |
+| `../tile-fight-gear.webp`, `../tile-instruments.webp`, `../tile-leather.webp` (in `public/images/`) | 4:5 portrait | Home category tiles |
 | `../about.webp` (`public/images/about.webp`) | 1600x690 landscape, BRIGHT with empty left side | About page banner (dark text on the left) |
 | `about-1..4.webp` | 4:5 portrait | About photo grid (workshop, makers, materials, finished goods) |
 | `sialkot.webp` | 4:3 landscape | Home "Why Sialkot" |

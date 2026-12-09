@@ -29,6 +29,8 @@ const kinds = { main: "MAIN PHOTO", side: "SIDE VIEW", detail: "DETAIL CLOSE-UP"
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 for (const p of found) {
+  // only <folder>/<file> images are generated; root-level photos (banners, tiles) are always real photos
+  if (!/^\/images\/[^/]+\/.+\.webp$/.test(p)) continue;
   const file = path.join(pub, p);
   if (fs.existsSync(file)) continue;
   fs.mkdirSync(path.dirname(file), { recursive: true });

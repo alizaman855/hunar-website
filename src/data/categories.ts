@@ -30,7 +30,7 @@ export const categories: Category[] = [
     intro:
       "Boxing, Muay Thai and MMA gloves, shin guards, hand wraps, fight shorts, BJJ gis and rash guards — made in Sialkot and finished with your branding. Low MOQ, samples first.",
     tileText: "Gloves, shorts, gis & more",
-    tileImage: "/images/site/tile-fight-gear.webp",
+    tileImage: "/images/tile-fight-gear.webp",
     bannerImage: "/images/fight-gear.webp",
     bannerStyle: "light-photo",
     bannerAlt: "Boxing gloves, shin guards and hand wraps on a gym rack",
@@ -57,7 +57,7 @@ export const categories: Category[] = [
     intro:
       "Barber scissors, thinning shears, eyelash extension tweezers and beauty tools — precision-finished and laser-engraved with your brand.",
     tileText: "Scissors, tweezers & tools",
-    tileImage: "/images/site/tile-instruments.webp",
+    tileImage: "/images/tile-instruments.webp",
     bannerImage: "/images/instruments.webp",
     bannerStyle: "light-photo",
     bannerAlt: "Barber scissors, thinning shears, lash tweezers and nippers on a shelf",
@@ -80,7 +80,7 @@ export const categories: Category[] = [
     intro:
       "Biker, bomber and classic leather jackets plus leather gloves, made to your pattern, trims and labels. Ideal for fashion brands and boutiques that want a small first run.",
     tileText: "Jackets & leather gloves",
-    tileImage: "/images/site/tile-leather.webp",
+    tileImage: "/images/tile-leather.webp",
     bannerImage: "/images/leather.webp",
     bannerStyle: "light-photo",
     bannerAlt: "Leather biker and bomber jackets on a rail with leather gloves on a workbench",
