@@ -17,7 +17,6 @@ found.add("/images/site/hero.webp");
 found.add("/images/site/og-default.webp");
 for (let i = 1; i <= 4; i++) found.add(`/images/site/about-${i}.webp`);
 found.add("/images/site/sialkot.webp");
-found.add("/images/site/private-label.webp");
 
 const tint = {
   "fight-gear": "#d9d9d9",

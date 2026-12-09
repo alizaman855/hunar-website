@@ -42,7 +42,7 @@ Each of these needs `-main`, `-side`, `-detail`, `-branding`:
 | `../about.webp` (`public/images/about.webp`) | 1600x690 landscape, BRIGHT with empty left side | About page banner (dark text on the left) |
 | `about-1..4.webp` | 4:5 portrait | About photo grid (workshop, makers, materials, finished goods) |
 | `sialkot.webp` | 4:3 landscape | Home "Why Sialkot" |
-| `private-label.webp` | landscape | Reserved |
+| `../private-label.webp` (`public/images/private-label.webp`) | 1600x690 landscape, BRIGHT with empty left side | Private label page banner (dark text on the left) |
 | `og-default.webp` | 1200x630 | Default social share image |
 
 ## Rules

@@ -239,6 +239,11 @@
   "h": 1500,
   "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JZwDCgC0kAAD+7EmK5DYAAAA="
  },
+ "/images/private-label.webp": {
+  "w": 1600,
+  "h": 686,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAcAA4BaJaAAAutF+EhnsAD+9isn94I5XjwNhnRJDwcg9y96Gwxb7iYHuCRGb6DBze/gzgKb0r9HgxAAAA=="
+ },
  "/images/site/about-1.webp": {
   "w": 1600,
   "h": 1000,
@@ -268,11 +273,6 @@
   "w": 1200,
   "h": 630,
   "blur": "data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoQAAgAA4BaJaQAA3AA/u+oAAA="
- },
- "/images/site/private-label.webp": {
-  "w": 1600,
-  "h": 1000,
-  "blur": "data:image/webp;base64,UklGRigAAABXRUJQVlA4IBwAAAAwAQCdASoQAAoAA4BaJaQAA3AA/u+s/+PqAAAA"
  },
  "/images/site/sialkot.webp": {
   "w": 1600,

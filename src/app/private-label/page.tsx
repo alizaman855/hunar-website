@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { CheckCircle2, FlaskConical, Hammer, Package, Printer, Send, Stamp, Truck, Zap } from "lucide-react";
 import { ButtonLink } from "@/components/Button";
-import { Container, PageBanner, SectionHeading } from "@/components/Section";
+import { Container, LightPhotoBanner, SectionHeading } from "@/components/Section";
 import { PLACEHOLDER } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description:
     "How private label works at Hunar: send your logo, approve a sample, then production and worldwide shipping. Printing, embossing, laser engraving and custom packaging.",
   alternates: { canonical: "/private-label" },
+  openGraph: { images: ["/images/private-label.webp"] },
 };
 
 const steps = [
@@ -46,10 +47,12 @@ const faqs = [
 export default function PrivateLabelPage() {
   return (
     <>
-      <PageBanner
+      <LightPhotoBanner
         eyebrow="Private label"
         title="Your brand. Our workshop."
         text="Launch or grow your own label with products made in Sialkot, branded your way, with a low minimum order."
+        image="/images/private-label.webp"
+        alt="A workbench with black boxing gloves, leather swatches, a logo sheet, tweezers and shipping boxes"
       />
 
       <section className="py-16 md:py-24">
