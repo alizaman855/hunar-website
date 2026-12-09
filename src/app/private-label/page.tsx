@@ -21,7 +21,7 @@ const steps = [
 const branding = [
   { icon: Printer, title: "Printing", text: "Screen print, heat transfer or sublimation on gloves, shorts, gis and rash guards." },
   { icon: Stamp, title: "Embossing", text: "Debossed or embossed logos on leather gloves, jackets and straps." },
-  { icon: Zap, title: "Laser engraving", text: "Permanent, crisp engraving on scissors, tweezers and dental instruments." },
+  { icon: Zap, title: "Laser engraving", text: "Permanent, crisp engraving on scissors, tweezers and beauty tools." },
   { icon: Package, title: "Custom packaging", text: "Branded boxes, pouches, hang-tags, woven labels and instruction cards." },
 ];
 

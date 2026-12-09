@@ -53,9 +53,9 @@ export const categories: Category[] = [
   {
     slug: "instruments",
     name: "Instruments",
-    tagline: "Precision tools for stylists, artists and clinics.",
+    tagline: "Precision tools for stylists, barbers and lash artists.",
     intro:
-      "Barber scissors, thinning shears, eyelash extension tweezers, beauty tools and dental instruments — precision-finished and laser-engraved with your brand.",
+      "Barber scissors, thinning shears, eyelash extension tweezers and beauty tools — precision-finished and laser-engraved with your brand.",
     tileText: "Scissors, tweezers & tools",
     tileImage: "/images/site/tile-instruments.webp",
     bannerImage: "/images/instruments.webp",
@@ -63,15 +63,14 @@ export const categories: Category[] = [
     bannerAlt: "Barber scissors, thinning shears, lash tweezers and nippers on a shelf",
     metaTitle: "Private Label Lash Tweezers & Barber Scissors | Hunar Sialkot",
     metaDescription:
-      "Private-label eyelash extension tweezers, barber scissors, thinning shears, beauty tools and dental instruments made in Sialkot, Pakistan. Laser-engraved branding, low MOQ.",
+      "Private-label eyelash extension tweezers, barber scissors, thinning shears, and beauty tools made in Sialkot, Pakistan. Laser-engraved branding, low MOQ.",
     featuredTitle: "Precision instruments",
-    filters: ["Lash tweezers", "Barber scissors", "Thinning shears", "Beauty tools", "Dental"],
+    filters: ["Lash tweezers", "Barber scissors", "Thinning shears", "Beauty tools"],
     range: [
       "Barber scissors",
       "Thinning shears",
       "Eyelash extension tweezers",
       "Beauty tools",
-      "Dental instruments",
     ],
   },
   {

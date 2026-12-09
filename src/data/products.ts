@@ -200,21 +200,6 @@ export const products: Product[] = [
     ],
     featured: true,
   },
-  {
-    slug: "dental-examination-instrument-set",
-    name: "Dental Examination Instrument Set",
-    category: "instruments",
-    type: "Dental",
-    description:
-      "Stainless steel dental examination set (mirror, probe, tweezers) in a branded cassette or pouch. Marking and packaging to your specification.",
-    options: ["Set contents to your request", "Stainless steel", "Laser marking", "Custom cassette or pouch"],
-    images: [
-      "/images/instruments/dental-examination-instrument-set-main.webp",
-      "/images/instruments/dental-examination-instrument-set-side.webp",
-      "/images/instruments/dental-examination-instrument-set-detail.webp",
-      "/images/instruments/dental-examination-instrument-set-branding.webp",
-    ],
-  },
 ];
 
 export function getProduct(slug: string) {

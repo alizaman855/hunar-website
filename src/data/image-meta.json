@@ -89,26 +89,6 @@
   "h": 688,
   "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAcAA4BaJZwAAltT68QwAP7038MhkVZmIqP2PBbEyLhOw7o2cBltd6FNQf69WUvSVMc0rYAAAA=="
  },
- "/images/instruments/dental-examination-instrument-set-branding.webp": {
-  "w": 1200,
-  "h": 1500,
-  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
- },
- "/images/instruments/dental-examination-instrument-set-detail.webp": {
-  "w": 1200,
-  "h": 1500,
-  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
- },
- "/images/instruments/dental-examination-instrument-set-main.webp": {
-  "w": 1200,
-  "h": 1500,
-  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
- },
- "/images/instruments/dental-examination-instrument-set-side.webp": {
-  "w": 1200,
-  "h": 1500,
-  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
- },
  "/images/instruments/hair-thinning-shears-branding.webp": {
   "w": 1200,
   "h": 1500,
@@ -273,11 +253,6 @@
   "w": 1600,
   "h": 1000,
   "blur": "data:image/webp;base64,UklGRigAAABXRUJQVlA4IBwAAAAwAQCdASoQAAoAA4BaJaQAA3AA/vCFjBgVYAAA"
- },
- "/images/site/banner-instruments.webp": {
-  "w": 1600,
-  "h": 1000,
-  "blur": "data:image/webp;base64,UklGRioAAABXRUJQVlA4IB4AAAAwAQCdASoQAAoAA4BaJaQAA3AA/vBvDDSddOPEAAA="
  },
  "/images/site/banner-leather.webp": {
   "w": 1600,

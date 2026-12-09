@@ -31,7 +31,7 @@ Each of these needs `-main`, `-side`, `-detail`, `-branding`:
 
 - fight-gear: `olive-leather-boxing-gloves`, `red-black-boxing-gloves`, `muay-thai-boxing-gloves`, `muay-thai-fight-shorts`
 - leather: `classic-leather-biker-jacket`, `leather-bomber-jacket`, `leather-driving-gloves`
-- instruments: `rose-gold-eyelash-extension-tweezers-set`, `professional-barber-scissors`, `hair-thinning-shears`, `professional-cuticle-nippers`, `dental-examination-instrument-set`
+- instruments: `rose-gold-eyelash-extension-tweezers-set`, `professional-barber-scissors`, `hair-thinning-shears`, `professional-cuticle-nippers`
 
 ## Site images (`public/images/site/`)
 
