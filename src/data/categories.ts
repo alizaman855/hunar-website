@@ -81,7 +81,9 @@ export const categories: Category[] = [
       "Biker, bomber and classic leather jackets plus leather gloves, made to your pattern, trims and labels. Ideal for fashion brands and boutiques that want a small first run.",
     tileText: "Jackets & leather gloves",
     tileImage: "/images/site/tile-leather.webp",
-    bannerImage: "/images/site/banner-leather.webp",
+    bannerImage: "/images/leather.webp",
+    bannerStyle: "light-photo",
+    bannerAlt: "Leather biker and bomber jackets on a rail with leather gloves on a workbench",
     metaTitle: "Custom Leather Jackets & Gloves Manufacturer | Hunar Sialkot",
     metaDescription:
       "Private-label leather jackets (biker, bomber, classic) and leather gloves made in Sialkot, Pakistan. Custom labels, low MOQ and worldwide shipping.",

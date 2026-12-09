@@ -169,6 +169,11 @@
   "h": 1500,
   "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
  },
+ "/images/leather.webp": {
+  "w": 1600,
+  "h": 688,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAcAA4BaJaACw7DG2wRMtAD+9ODcMjJNpjybZfg+9Meo4xn3d3bkcvM8nGyUAplIsrlOa7KoCg/l07LvzIgAAAA="
+ },
  "/images/leather/classic-leather-biker-jacket-branding.webp": {
   "w": 1200,
   "h": 1500,
@@ -253,11 +258,6 @@
   "w": 1600,
   "h": 1000,
   "blur": "data:image/webp;base64,UklGRigAAABXRUJQVlA4IBwAAAAwAQCdASoQAAoAA4BaJaQAA3AA/vCFjBgVYAAA"
- },
- "/images/site/banner-leather.webp": {
-  "w": 1600,
-  "h": 1000,
-  "blur": "data:image/webp;base64,UklGRioAAABXRUJQVlA4IB4AAAAwAQCdASoQAAoAA4BaJaQAA3AA/vBuIbzquXk2AAA="
  },
  "/images/site/hero.webp": {
   "w": 1600,
