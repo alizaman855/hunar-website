@@ -1,4 +1,9 @@
 {
+ "/images/fight-gear.webp": {
+  "w": 1600,
+  "h": 686,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAcAA4BaJYwAAgPl8EjQAAD+6JcD6cighb57fhF0gpoEkqkNDXUcHiTmr9OXcNTFDKrM+iA+WkT6MaT1D0oAAAA="
+ },
  "/images/fight-gear/muay-thai-boxing-gloves-branding.webp": {
   "w": 1200,
   "h": 1500,
@@ -263,11 +268,6 @@
   "w": 1600,
   "h": 1000,
   "blur": "data:image/webp;base64,UklGRigAAABXRUJQVlA4IBwAAAAwAQCdASoQAAoAA4BaJaQAA3AA/vCFjBgVYAAA"
- },
- "/images/site/banner-fight-gear.webp": {
-  "w": 1600,
-  "h": 1000,
-  "blur": "data:image/webp;base64,UklGRioAAABXRUJQVlA4IB4AAAAwAQCdASoQAAoAA4BaJaQAA3AA/vCIHc3ppcHgAAA="
  },
  "/images/site/banner-instruments.webp": {
   "w": 1600,

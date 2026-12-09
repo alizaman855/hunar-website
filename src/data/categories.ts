@@ -9,6 +9,8 @@ export type Category = {
   tileText: string;
   tileImage: string;
   bannerImage: string;
+  /** "light-photo": bright photo banner, dark text on the left, no overlay */
+  bannerStyle?: "light-photo";
   metaTitle: string;
   metaDescription: string;
   /** Product types we make in this line (shown on the page even before products are added) */
@@ -28,7 +30,8 @@ export const categories: Category[] = [
       "Boxing, Muay Thai and MMA gloves, shin guards, hand wraps, fight shorts, BJJ gis and rash guards — made in Sialkot and finished with your branding. Low MOQ, samples first.",
     tileText: "Gloves, shorts, gis & more",
     tileImage: "/images/site/tile-fight-gear.webp",
-    bannerImage: "/images/site/banner-fight-gear.webp",
+    bannerImage: "/images/fight-gear.webp",
+    bannerStyle: "light-photo",
     metaTitle: "Custom Boxing Gloves Manufacturer | Hunar Sialkot",
     metaDescription:
       "Private-label boxing gloves, Muay Thai gloves, MMA gear, shin guards, fight shorts and BJJ gis made in Sialkot, Pakistan. Low MOQ, samples first, worldwide shipping.",

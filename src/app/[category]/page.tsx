@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/Button";
-import { Container, PageBanner } from "@/components/Section";
+import { Container, LightPhotoBanner, PageBanner } from "@/components/Section";
 import ProductBrowser from "@/components/ProductBrowser";
 import InstrumentsPrivateLabel from "@/components/InstrumentsPrivateLabel";
 import { categories, getCategory } from "@/data/categories";
@@ -34,7 +34,11 @@ export default async function CategoryPage({ params }: { params: Promise<Params>
 
   return (
     <>
-      <PageBanner eyebrow={c.tagline} title={c.name} text={c.intro} />
+      {c.bannerStyle === "light-photo" ? (
+        <LightPhotoBanner eyebrow={c.tagline} title={c.name} text={c.intro} image={c.bannerImage} alt={`${c.name}: boxing gloves, shin guards and hand wraps on a gym rack`} />
+      ) : (
+        <PageBanner eyebrow={c.tagline} title={c.name} text={c.intro} />
+      )}
       <section className="py-12 md:py-16">
         <Container>
           <ProductBrowser products={products} filters={c.filters} />
