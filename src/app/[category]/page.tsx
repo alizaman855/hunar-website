@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/Button";
 import { Container, PageBanner } from "@/components/Section";
 import ProductBrowser from "@/components/ProductBrowser";
+import InstrumentsPrivateLabel from "@/components/InstrumentsPrivateLabel";
 import { categories, getCategory } from "@/data/categories";
 import { getProductsByCategory } from "@/data/products";
 import { toView } from "@/lib/images";
@@ -36,12 +37,13 @@ export default async function CategoryPage({ params }: { params: Promise<Params>
       <PageBanner eyebrow={c.tagline} title={c.name} text={c.intro} />
       <section className="py-12 md:py-16">
         <Container>
-          <ProductBrowser products={products} />
+          <ProductBrowser products={products} filters={c.filters} />
           <p className="mt-12 text-sm text-mute">
             Also made to order: {c.range.join(", ").toLowerCase()}.
           </p>
         </Container>
       </section>
+      {c.slug === "instruments" && <InstrumentsPrivateLabel />}
       <section className="bg-soft">
         <Container className="py-14 text-center">
           <h2 className="text-xl md:text-3xl font-extrabold uppercase tracking-tight">Want it with your brand on it?</h2>

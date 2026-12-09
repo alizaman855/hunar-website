@@ -29,9 +29,9 @@ Up to 6 images per product are supported: add more as `-5`, `-6` (e.g. `-lifesty
 
 Each of these needs `-main`, `-side`, `-detail`, `-branding`:
 
-- fight-gear: `olive-leather-boxing-gloves`, `red-black-boxing-gloves`, `muay-thai-fight-shorts`
+- fight-gear: `olive-leather-boxing-gloves`, `red-black-boxing-gloves`, `muay-thai-boxing-gloves`, `muay-thai-fight-shorts`
 - leather: `classic-leather-biker-jacket`, `leather-bomber-jacket`, `leather-driving-gloves`
-- instruments: `rose-gold-eyelash-extension-tweezers-set`, `professional-barber-scissors`, `hair-thinning-shears`
+- instruments: `rose-gold-eyelash-extension-tweezers-set`, `professional-barber-scissors`, `hair-thinning-shears`, `professional-cuticle-nippers`, `dental-examination-instrument-set`
 
 ## Site images (`public/images/site/`)
 

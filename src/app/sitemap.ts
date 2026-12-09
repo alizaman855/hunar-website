@@ -5,7 +5,7 @@ import { SITE } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const pages = ["", "/private-label", "/about", "/quote", "/contact"].map((p) => ({
+  const pages = ["", "/private-label", "/private-label-lash-tweezers", "/custom-barber-scissors-manufacturer-sialkot", "/about", "/quote", "/contact"].map((p) => ({
     url: `${SITE.url}${p}`,
     lastModified: now,
     priority: p === "" ? 1 : 0.7,

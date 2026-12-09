@@ -50,6 +50,23 @@ export const products: Product[] = [
       "/images/fight-gear/red-black-boxing-gloves-detail.webp",
       "/images/fight-gear/red-black-boxing-gloves-branding.webp",
     ],
+    featured: true,
+  },
+  {
+    slug: "muay-thai-boxing-gloves",
+    name: "Muay Thai Boxing Gloves",
+    category: "fight-gear",
+    type: "Muay Thai gloves",
+    description:
+      "Flexible-wrist Muay Thai gloves with extra-dense padding for pad work, bag work and clinch. Finished with your logo, colours and packaging.",
+    options: ["10 / 12 / 14 / 16 oz", "Leather or premium synthetic", "Velcro closure", "Custom logo & colours"],
+    images: [
+      "/images/fight-gear/muay-thai-boxing-gloves-main.webp",
+      "/images/fight-gear/muay-thai-boxing-gloves-side.webp",
+      "/images/fight-gear/muay-thai-boxing-gloves-detail.webp",
+      "/images/fight-gear/muay-thai-boxing-gloves-branding.webp",
+    ],
+    featured: true,
   },
   {
     slug: "muay-thai-fight-shorts",
@@ -65,6 +82,7 @@ export const products: Product[] = [
       "/images/fight-gear/muay-thai-fight-shorts-detail.webp",
       "/images/fight-gear/muay-thai-fight-shorts-branding.webp",
     ],
+    featured: true,
   },
 
   // ---------- LEATHER ----------
@@ -98,6 +116,7 @@ export const products: Product[] = [
       "/images/leather/leather-bomber-jacket-detail.webp",
       "/images/leather/leather-bomber-jacket-branding.webp",
     ],
+    featured: true,
   },
   {
     slug: "leather-driving-gloves",
@@ -113,6 +132,7 @@ export const products: Product[] = [
       "/images/leather/leather-driving-gloves-detail.webp",
       "/images/leather/leather-driving-gloves-branding.webp",
     ],
+    featured: true,
   },
 
   // ---------- INSTRUMENTS ----------
@@ -120,7 +140,7 @@ export const products: Product[] = [
     slug: "rose-gold-eyelash-extension-tweezers-set",
     name: "Rose Gold Eyelash Extension Tweezers Set",
     category: "instruments",
-    type: "Eyelash tweezers",
+    type: "Lash tweezers",
     description:
       "Precision-aligned stainless steel tweezers in a rose gold finish for isolation and volume lashing. Supplied as a set in a branded case, with your logo laser-engraved.",
     options: ["Straight / curved / volume tips", "Rose gold, silver or black finish", "Laser-engraved logo", "Branded case or pouch"],
@@ -162,6 +182,38 @@ export const products: Product[] = [
       "/images/instruments/hair-thinning-shears-detail.webp",
       "/images/instruments/hair-thinning-shears-branding.webp",
     ],
+    featured: true,
+  },
+  {
+    slug: "professional-cuticle-nippers",
+    name: "Professional Cuticle Nippers",
+    category: "instruments",
+    type: "Beauty tools",
+    description:
+      "Sharp, precisely aligned cuticle nippers for manicure and nail-care professionals. Laser-engrave your brand and choose your finish and pouch.",
+    options: ["Half or full jaw", "Stainless steel", "Matte, rose gold or black finish", "Laser-engraved logo & custom pouch"],
+    images: [
+      "/images/instruments/professional-cuticle-nippers-main.webp",
+      "/images/instruments/professional-cuticle-nippers-side.webp",
+      "/images/instruments/professional-cuticle-nippers-detail.webp",
+      "/images/instruments/professional-cuticle-nippers-branding.webp",
+    ],
+    featured: true,
+  },
+  {
+    slug: "dental-examination-instrument-set",
+    name: "Dental Examination Instrument Set",
+    category: "instruments",
+    type: "Dental",
+    description:
+      "Stainless steel dental examination set (mirror, probe, tweezers) in a branded cassette or pouch. Marking and packaging to your specification.",
+    options: ["Set contents to your request", "Stainless steel", "Laser marking", "Custom cassette or pouch"],
+    images: [
+      "/images/instruments/dental-examination-instrument-set-main.webp",
+      "/images/instruments/dental-examination-instrument-set-side.webp",
+      "/images/instruments/dental-examination-instrument-set-detail.webp",
+      "/images/instruments/dental-examination-instrument-set-branding.webp",
+    ],
   },
 ];
 
@@ -171,6 +223,10 @@ export function getProduct(slug: string) {
 
 export function getProductsByCategory(category: CategorySlug) {
   return products.filter((p) => p.category === category);
+}
+
+export function getFeaturedByCategory(category: CategorySlug) {
+  return products.filter((p) => p.featured && p.category === category);
 }
 
 export function getFeaturedProducts() {

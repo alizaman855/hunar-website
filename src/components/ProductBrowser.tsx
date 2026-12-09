@@ -1,11 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ProductGrid } from "./ProductCard";
 import type { ProductView } from "@/lib/images";
 
-export default function ProductBrowser({ products }: { products: ProductView[] }) {
-  const types = useMemo(() => Array.from(new Set(products.map((p) => p.type))), [products]);
+export default function ProductBrowser({ products, filters }: { products: ProductView[]; filters?: string[] }) {
+  const types = useMemo(() => filters ?? Array.from(new Set(products.map((p) => p.type))), [products, filters]);
   const [active, setActive] = useState<string>("All");
   const shown = active === "All" ? products : products.filter((p) => p.type === active);
 
@@ -28,7 +29,7 @@ export default function ProductBrowser({ products }: { products: ProductView[] }
       {shown.length ? (
         <ProductGrid products={shown} />
       ) : (
-        <p className="text-mute py-16 text-center">New products coming soon. Contact us for the full range.</p>
+        <p className="text-mute py-16 text-center">New {active.toLowerCase()} coming soon. <Link href="/quote" className="underline">Ask us for the full range</Link>.</p>
       )}
     </div>
   );

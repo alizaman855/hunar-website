@@ -6,7 +6,7 @@ import { ButtonLink } from "@/components/Button";
 import { Container, SectionHeading } from "@/components/Section";
 import { ProductGrid } from "@/components/ProductCard";
 import { categories } from "@/data/categories";
-import { getFeaturedProducts } from "@/data/products";
+import { getFeaturedByCategory } from "@/data/products";
 import { img, toView } from "@/lib/images";
 
 export const metadata: Metadata = {
@@ -30,8 +30,6 @@ const trust = [
 ];
 
 export default function HomePage() {
-  const featured = getFeaturedProducts().map(toView);
-
   return (
     <>
       {/* Hero */}
@@ -109,15 +107,27 @@ export default function HomePage() {
         </Container>
       </section>
 
-      {/* Featured */}
-      <section className="py-16 md:py-24">
-        <Container>
-          <div className="flex flex-wrap items-end justify-between gap-4 mb-12">
-            <SectionHeading eyebrow="Featured" title="Popular with our partners" />
-          </div>
-          <ProductGrid products={featured} />
-        </Container>
-      </section>
+      {/* Featured, one section per product line (same order as the tiles) */}
+      {categories.map((c) => {
+        const items = getFeaturedByCategory(c.slug).map(toView);
+        if (!items.length) return null;
+        return (
+          <section key={c.slug} id={`featured-${c.slug}`} className="py-14 md:py-20 border-t border-line first-of-type:border-t-0">
+            <Container>
+              <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
+                <div>
+                  <p className="label text-gold">Featured</p>
+                  <h2 className="mt-3 text-2xl md:text-4xl font-extrabold uppercase tracking-tight">{c.featuredTitle}</h2>
+                </div>
+                <Link href={`/${c.slug}`} className="inline-flex items-center gap-2 text-[0.6875rem] font-bold uppercase tracking-[0.08em] border-b border-ink pb-0.5 hover:text-gold hover:border-gold">
+                  View all {c.name} <ArrowRight size={14} />
+                </Link>
+              </div>
+              <ProductGrid products={items} />
+            </Container>
+          </section>
+        );
+      })}
 
       {/* Trust band */}
       <section className="bg-soft">

@@ -21,8 +21,10 @@ export default function Footer() {
         <div>
           <h3 className={col}>Shop the range</h3>
           <Link href="/fight-gear" className={link}>Fight Gear</Link>
-          <Link href="/leather" className={link}>Leather</Link>
           <Link href="/instruments" className={link}>Instruments</Link>
+          <Link href="/leather" className={link}>Leather</Link>
+          <Link href="/private-label-lash-tweezers" className={link}>Private Label Lash Tweezers</Link>
+          <Link href="/custom-barber-scissors-manufacturer-sialkot" className={link}>Barber Scissors Manufacturer</Link>
         </div>
 
         <div>

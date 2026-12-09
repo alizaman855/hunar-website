@@ -1,4 +1,24 @@
 {
+ "/images/fight-gear/muay-thai-boxing-gloves-branding.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAgCdASoQABQAPu1iqk2ppaQiMAgBMB2JaQAAeyAA/u5bTAAAAA=="
+ },
+ "/images/fight-gear/muay-thai-boxing-gloves-detail.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAgCdASoQABQAPu1iqk2ppaQiMAgBMB2JaQAAeyAA/u5bTAAAAA=="
+ },
+ "/images/fight-gear/muay-thai-boxing-gloves-main.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAgCdASoQABQAPu1iqk2ppaQiMAgBMB2JaQAAeyAA/u5bTAAAAA=="
+ },
+ "/images/fight-gear/muay-thai-boxing-gloves-side.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAgCdASoQABQAPu1iqk2ppaQiMAgBMB2JaQAAeyAA/u5bTAAAAA=="
+ },
  "/images/fight-gear/muay-thai-fight-shorts-branding.webp": {
   "w": 1200,
   "h": 1500,
@@ -59,6 +79,26 @@
   "h": 1500,
   "blur": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAgCdASoQABQAPu1iqk2ppaQiMAgBMB2JaQAAeyAA/u5bTAAAAA=="
  },
+ "/images/instruments/dental-examination-instrument-set-branding.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
+ },
+ "/images/instruments/dental-examination-instrument-set-detail.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
+ },
+ "/images/instruments/dental-examination-instrument-set-main.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
+ },
+ "/images/instruments/dental-examination-instrument-set-side.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
+ },
  "/images/instruments/hair-thinning-shears-branding.webp": {
   "w": 1200,
   "h": 1500,
@@ -98,6 +138,26 @@
   "w": 1200,
   "h": 1500,
   "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
+ },
+ "/images/instruments/professional-cuticle-nippers-branding.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
+ },
+ "/images/instruments/professional-cuticle-nippers-detail.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQDLLC0kAAD+7mQ2Ye93eAA="
+ },
+ "/images/instruments/professional-cuticle-nippers-main.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQDLLC0kAAD+7l/tDFBZAAA="
+ },
+ "/images/instruments/professional-cuticle-nippers-side.webp": {
+  "w": 1200,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAgCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQDLLC0kAAD+7l/tDFBZAAA="
  },
  "/images/instruments/rose-gold-eyelash-extension-tweezers-set-branding.webp": {
   "w": 1200,

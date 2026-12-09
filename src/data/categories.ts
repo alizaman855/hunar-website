@@ -13,6 +13,10 @@ export type Category = {
   metaDescription: string;
   /** Product types we make in this line (shown on the page even before products are added) */
   range: string[];
+  /** Title of the featured section on the home page */
+  featuredTitle: string;
+  /** Fixed filter chips (in order). If omitted, chips are derived from product types. */
+  filters?: string[];
 };
 
 export const categories: Category[] = [
@@ -28,6 +32,7 @@ export const categories: Category[] = [
     metaTitle: "Custom Boxing Gloves Manufacturer | Hunar Sialkot",
     metaDescription:
       "Private-label boxing gloves, Muay Thai gloves, MMA gear, shin guards, fight shorts and BJJ gis made in Sialkot, Pakistan. Low MOQ, samples first, worldwide shipping.",
+    featuredTitle: "Fight gear",
     range: [
       "Boxing gloves",
       "Muay Thai gloves",
@@ -38,6 +43,28 @@ export const categories: Category[] = [
       "Thai / fight shorts",
       "BJJ gis",
       "Rash guards",
+    ],
+  },
+  {
+    slug: "instruments",
+    name: "Instruments",
+    tagline: "Precision tools for stylists, artists and clinics.",
+    intro:
+      "Barber scissors, thinning shears, eyelash extension tweezers, beauty tools and dental instruments — precision-finished and laser-engraved with your brand.",
+    tileText: "Scissors, tweezers & tools",
+    tileImage: "/images/site/tile-instruments.webp",
+    bannerImage: "/images/site/banner-instruments.webp",
+    metaTitle: "Private Label Lash Tweezers & Barber Scissors | Hunar Sialkot",
+    metaDescription:
+      "Private-label eyelash extension tweezers, barber scissors, thinning shears, beauty tools and dental instruments made in Sialkot, Pakistan. Laser-engraved branding, low MOQ.",
+    featuredTitle: "Precision instruments",
+    filters: ["Lash tweezers", "Barber scissors", "Thinning shears", "Beauty tools", "Dental"],
+    range: [
+      "Barber scissors",
+      "Thinning shears",
+      "Eyelash extension tweezers",
+      "Beauty tools",
+      "Dental instruments",
     ],
   },
   {
@@ -52,27 +79,8 @@ export const categories: Category[] = [
     metaTitle: "Custom Leather Jackets & Gloves Manufacturer | Hunar Sialkot",
     metaDescription:
       "Private-label leather jackets (biker, bomber, classic) and leather gloves made in Sialkot, Pakistan. Custom labels, low MOQ and worldwide shipping.",
+    featuredTitle: "Leather",
     range: ["Biker jackets", "Bomber jackets", "Classic jackets", "Leather gloves"],
-  },
-  {
-    slug: "instruments",
-    name: "Instruments",
-    tagline: "Precision tools for stylists, artists and clinics.",
-    intro:
-      "Barber scissors, thinning shears, eyelash extension tweezers, beauty tools and dental instruments — precision-finished and laser-engraved with your brand.",
-    tileText: "Scissors, tweezers & tools",
-    tileImage: "/images/site/tile-instruments.webp",
-    bannerImage: "/images/site/banner-instruments.webp",
-    metaTitle: "Private Label Lash Tweezers & Barber Scissors | Hunar Sialkot",
-    metaDescription:
-      "Private-label eyelash extension tweezers, barber scissors, thinning shears, beauty tools and dental instruments made in Sialkot, Pakistan. Laser-engraved branding, low MOQ.",
-    range: [
-      "Barber scissors",
-      "Thinning shears",
-      "Eyelash extension tweezers",
-      "Beauty tools",
-      "Dental instruments",
-    ],
   },
 ];
 
