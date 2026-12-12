@@ -66,7 +66,7 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
         </nav>
 
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-14">
-          <div className="min-w-0"><Gallery images={product.imgs} name={product.name} /></div>
+          <div className="min-w-0"><Gallery images={product.imgs} name={product.name} fit={product.fit} /></div>
 
           <div className="min-w-0 md:pt-2">
             <p className="label text-gold">{product.type}</p>

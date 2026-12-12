@@ -2,10 +2,11 @@
 
 import { useRef, useState } from "react";
 import AppImage from "./AppImage";
-import type { Img } from "@/lib/images";
+import { fitClass, type Img } from "@/lib/images";
+import type { Product } from "@/data/products";
 
 /** Swipeable (scroll-snap) gallery with thumbnails. */
-export default function Gallery({ images, name }: { images: Img[]; name: string }) {
+export default function Gallery({ images, name, fit }: { images: Img[]; name: string; fit?: Product["fit"] }) {
   const track = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
 
@@ -36,7 +37,7 @@ export default function Gallery({ images, name }: { images: Img[]; name: string 
               aria-current={i === index}
               className={`relative aspect-[4/5] bg-soft border ${i === index ? "border-ink" : "border-transparent hover:border-line"}`}
             >
-              <AppImage img={im} alt="" sizes="88px" className="h-full w-full object-cover" />
+              <AppImage img={im} alt="" sizes="88px" className={`h-full w-full ${fitClass(fit, i)}`} />
             </button>
           ))}
         </div>
@@ -57,7 +58,7 @@ export default function Gallery({ images, name }: { images: Img[]; name: string 
                 alt={`${name} — photo ${i + 1}`}
                 priority={i === 0}
                 sizes="(min-width: 768px) 50vw, 100vw"
-                className="h-full w-full object-cover"
+                className={`h-full w-full ${fitClass(fit, i)}`}
               />
             </div>
           ))}

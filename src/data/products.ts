@@ -10,6 +10,7 @@ export type Product = {
   moq?: string; // e.g. "50 pairs" — shows [PLACEHOLDER] if empty
   images: string[]; // 1–6 paths under /images/<category>/ (first = main)
   featured?: boolean; // show on home page
+  fit?: "contain" | ("cover" | "contain")[]; // "contain" for images with text so nothing is cropped; an array sets it per image
 };
 
 /**
@@ -136,6 +137,64 @@ export const products: Product[] = [
   },
 
   // ---------- INSTRUMENTS ----------
+  {
+    slug: "pink-butterfly-lash-tweezer-set",
+    name: "Pink Butterfly Lash Tweezer Set (5 pcs)",
+    category: "instruments",
+    type: "Lash tweezers",
+    description: "5-piece lash tweezer set with diamond grip, heart cut and butterfly charm. Your logo engraved in gold.",
+    options: [
+      "Isolation, L-shape, 45°, 90° and curved tips",
+      "Fiber-grip tip option available",
+      "Japanese stainless steel, hand-finished",
+      "Diamond anti-slip grip",
+      "Heart-cut end with butterfly charm",
+      "Pink coating, other colors available",
+      "Custom logo engraving",
+      "Low MOQ · Samples available",
+    ],
+    images: ["/products/instruments/pink-set-1.webp", "/products/instruments/pink-set-2.webp"],
+    fit: ["contain", "cover"],
+  },
+  {
+    slug: "mint-lash-tweezer-set",
+    name: "Mint Lash Tweezer Set",
+    category: "instruments",
+    type: "Lash tweezers",
+    description: "Lash extension tweezer set in mint finish. Private label with your logo available.",
+    options: [
+      "Isolation, L-shape, volume and curved tips",
+      "Japanese stainless steel, hand-finished and tip-tested",
+      "Anti-slip grip",
+      "Mint color coating",
+      "Custom logo engraving, colors and branded pouch",
+    ],
+    moq: "On request",
+    images: ["/products/instruments/mint-set-1.webp", "/products/instruments/mint-set-2.webp"],
+    fit: "contain",
+  },
+  {
+    slug: "black-fiber-tip-lash-tweezer-set",
+    name: "Black Fiber-Tip Lash Tweezer Set (4 pcs)",
+    category: "instruments",
+    type: "Lash tweezers",
+    description:
+      "4-piece lash extension tweezer set with fiber tips, diamond grip and gift box. Private label available.",
+    options: [
+      "Isolation (straight), L-shape, 90° volume and curved tips",
+      "Fiber-tip grip for easy lash pickup",
+      "Japanese stainless steel, hand-finished",
+      "Diamond-pattern anti-slip grip",
+      "Black coating",
+      "Custom logo engraving, colors and branded box",
+    ],
+    moq: "On request",
+    images: [
+      "/products/instruments/fiber-tip-set-1.jpg",
+      "/products/instruments/fiber-tip-set-2.jpg",
+      "/products/instruments/fiber-tip-set-3.jpg",
+    ],
+  },
   {
     slug: "rose-gold-eyelash-extension-tweezers-set",
     name: "Rose Gold Eyelash Extension Tweezers Set",

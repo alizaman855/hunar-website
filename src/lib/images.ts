@@ -11,6 +11,12 @@ export function img(src: string): Img {
   return m ? { src, width: m.w, height: m.h, blur: m.blur } : { src, width: 1200, height: 1500 };
 }
 
+/** Tailwind object-fit class for image `i` of a product. */
+export function fitClass(fit: Product["fit"], i: number): string {
+  const f = Array.isArray(fit) ? fit[i] : fit;
+  return f === "contain" ? "object-contain" : "object-cover";
+}
+
 export type ProductView = Product & { imgs: Img[] };
 
 export function toView(p: Product): ProductView {

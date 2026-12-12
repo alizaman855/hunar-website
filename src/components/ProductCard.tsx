@@ -1,6 +1,6 @@
 import Link from "next/link";
 import AppImage from "./AppImage";
-import type { ProductView } from "@/lib/images";
+import { fitClass, type ProductView } from "@/lib/images";
 
 export default function ProductCard({ product, priority = false }: { product: ProductView; priority?: boolean }) {
   const [main, second] = product.imgs;
@@ -12,14 +12,14 @@ export default function ProductCard({ product, priority = false }: { product: Pr
           alt={product.name}
           priority={priority}
           sizes="(min-width: 1024px) 25vw, 50vw"
-          className="absolute inset-0 h-full w-full object-cover"
+          className={`absolute inset-0 h-full w-full ${fitClass(product.fit, 0)}`}
         />
         {second && (
           <AppImage
             img={second}
             alt=""
             sizes="(min-width: 1024px) 25vw, 50vw"
-            className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+            className={`absolute inset-0 h-full w-full ${fitClass(product.fit, 1)} bg-soft opacity-0 transition-opacity duration-300 group-hover:opacity-100`}
           />
         )}
       </Link>
