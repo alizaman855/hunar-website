@@ -1,62 +1,42 @@
 import type { Metadata } from "next";
-import AppImage from "@/components/AppImage";
 import { ButtonLink } from "@/components/Button";
-import { Container, LightPhotoBanner, SectionHeading } from "@/components/Section";
-import { PLACEHOLDER } from "@/data/site";
-import { img } from "@/lib/images";
+import { Container, PageBanner, SectionHeading } from "@/components/Section";
+import { CTA_LABEL, DEFAULT_OG_IMAGE, MOQ_TEXT } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "About Hunar | Manufacturer in Sialkot, Pakistan",
   description:
-    "Hunar is a family of workshops in Sialkot, Pakistan making private-label fight gear, leather goods and professional instruments for brands worldwide.",
+    "Hunar makes private-label lash tweezers, brow tweezers, cuticle scissors and nippers in Sialkot, Pakistan, where most of the world's professional beauty instruments are made.",
   alternates: { canonical: "/about" },
-  openGraph: { images: ["/images/about.webp"] },
+  openGraph: { images: [DEFAULT_OG_IMAGE] },
 };
 
 const why = [
-  ["Low MOQ", "Start small, test your market, then scale."],
-  ["Samples first", "Approve quality before any bulk production."],
-  ["Custom branding", "Printing, embossing, laser engraving and packaging."],
-  ["Direct from the maker", "You talk to the people who make your product."],
-  ["Worldwide shipping", "UK, USA, EU, Gulf and beyond."],
-  ["Three specialist lines", "Fight gear, leather and instruments under one roof."],
+  ["MOQ 50 pieces", "Mixed styles allowed, so you can start small and test your market."],
+  ["Samples on request", "Check the tips, finish and engraving before bulk production."],
+  ["Your logo, laser-engraved", "Pouch included. Branded boxes available on request."],
+  ["Tested piece by piece", "Japanese stainless steel, hand-finished and tested."],
+  ["Photos & video before dispatch", "You see every order before it ships."],
+  ["Shipping worldwide", "Quoted per order."],
 ];
 
 export default function AboutPage() {
   return (
     <>
-      <LightPhotoBanner
-        eyebrow="About Hunar"
-        title="Made by hand in Sialkot"
-        image="/images/about.webp"
-        alt="A leather workbench in the Hunar workshop with a folded jacket, leather roll, tools and scissors"
-      />
+      <PageBanner eyebrow="About Hunar" title="Made by hand in Sialkot" text="Precision lash tweezers, brow tweezers and nail tools for the beauty trade." />
 
       <section className="py-16 md:py-24">
         <Container className="grid gap-12 md:grid-cols-2">
           <SectionHeading eyebrow="Our story" title="Craftsmanship that travels the world" />
           <div className="space-y-5 text-mute leading-relaxed">
             <p>
-              Sialkot has a long tradition of making things well, from sports goods and leather to surgical and beauty instruments. Hunar grew out of that tradition.
-              We bring together skilled makers in each trade so that brands, gyms and shops anywhere can have their own products without the usual barriers.
+              Sialkot is where most of the world&apos;s professional beauty instruments are made. Hunar grew out of that tradition. We work with skilled
+              makers so that lash and brow academies, supply stores, beauty brands and salons anywhere can have their own tools without the usual barriers.
             </p>
             <p>
-              We are not a trading middleman. We manage production, quality checks and shipping ourselves, and we work with every customer on samples first,
-              so you see exactly what you are getting.
+              Every piece is hand-finished and tested before it ships, and you get photos and video of your order before dispatch. Samples are available on request.
             </p>
-            <p className="text-sm">Founded: {PLACEHOLDER} · Team size: {PLACEHOLDER} · Workshop area: {PLACEHOLDER}</p>
-          </div>
-        </Container>
-      </section>
-
-      <section className="pb-16 md:pb-24">
-        <Container>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
-            {[1, 2, 3, 4].map((n) => (
-              <div key={n} className="relative aspect-[4/5] bg-soft overflow-hidden">
-                <AppImage img={img(`/images/site/about-${n}.webp`)} alt={`Hunar workshop photo ${n}`} sizes="(min-width: 768px) 25vw, 50vw" className="absolute inset-0 h-full w-full object-cover" />
-              </div>
-            ))}
+            <p className="text-sm">MOQ {MOQ_TEXT}.</p>
           </div>
         </Container>
       </section>
@@ -78,7 +58,7 @@ export default function AboutPage() {
       <section className="bg-ink text-white">
         <Container className="py-16 text-center">
           <h2 className="text-2xl md:text-4xl font-extrabold uppercase tracking-tight">Let&apos;s make something together</h2>
-          <div className="mt-8"><ButtonLink href="/quote" variant="solid-light">Get a quote</ButtonLink></div>
+          <div className="mt-8"><ButtonLink href="/quote" variant="solid-light">{CTA_LABEL}</ButtonLink></div>
         </Container>
       </section>
     </>

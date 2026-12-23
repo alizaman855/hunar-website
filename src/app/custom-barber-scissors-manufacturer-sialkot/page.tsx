@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import SeoLanding, { type Landing } from "@/components/SeoLanding";
-import { PLACEHOLDER } from "@/data/site";
+import { MOQ_TEXT } from "@/data/site";
 
 const title = "Custom Barber Scissors Manufacturer Sialkot | Hunar";
 const description =
@@ -10,7 +10,8 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/custom-barber-scissors-manufacturer-sialkot" },
-  openGraph: { title, description, images: ["/images/instruments/professional-barber-scissors-main.webp"] },
+  // Parked: noindex until there are real barber scissor photos. Not in nav or sitemap.
+  robots: { index: false, follow: false },
 };
 
 const data: Landing = {
@@ -26,24 +27,23 @@ const data: Landing = {
     { title: "Blade type", text: "Straight cutting scissors, thinning shears with different tooth counts and texturising styles." },
     { title: "Finish & colour", text: "Matte, mirror, black, rose gold or coloured finishes, plus coloured tension screws and finger rest options." },
     { title: "Laser engraving", text: "Your logo on the blade or shank, permanent and sharp." },
-    { title: "Cases & pouches", text: "Leatherette cases, pouches and boxed sets with your branding." },
+    { title: "Cases & pouches", text: "Cases, pouches and boxed sets with your branding." },
     { title: "Matching sets", text: "Scissor and thinner combinations in matching finishes for your brand line." },
   ],
   why: {
     title: "Why source barber scissors from Sialkot",
     text: [
       "Sialkot has produced stainless steel scissors and instruments for generations. Makers, polishers and finishers work side by side, so quality is checked at every step.",
-      `We work samples-first. Typical MOQ ${PLACEHOLDER}, sample lead time ${PLACEHOLDER}. We confirm exact figures in your quote.`,
+      `Samples available on request. MOQ ${MOQ_TEXT}. Catalogue and pricing on request.`,
     ],
   },
   faqs: [
     { q: "Do you make barber scissors with my own brand?", a: "Yes. We laser-engrave your logo on the blade or shank and can supply branded cases and packaging." },
-    { q: "What is the minimum order?", a: `MOQ depends on the model and customisation. Typical MOQ: ${PLACEHOLDER}. We confirm it in your quote.` },
-    { q: "Can I order a sample first?", a: `Yes. Samples let you check balance, sharpness and finish before bulk production. Sample time and cost: ${PLACEHOLDER}.` },
+    { q: "What is the minimum order?", a: `MOQ is ${MOQ_TEXT}.` },
+    { q: "Can I order a sample first?", a: "Yes. Samples are available on request, so you can check balance, sharpness and finish before bulk production." },
     { q: "Can you copy a model I already sell?", a: "Send photos, dimensions or a sample and we advise on the closest match. We only produce to designs you have the right to use." },
     { q: "Do you ship to the UK, USA and Gulf?", a: "Yes. We ship worldwide by courier or freight and help with the shipping documents." },
   ],
-  relatedLink: { href: "/private-label-lash-tweezers", label: "private label lash tweezers" },
 };
 
 export default function Page() {

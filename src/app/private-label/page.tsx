@@ -1,58 +1,55 @@
 import type { Metadata } from "next";
-import { CheckCircle2, FlaskConical, Hammer, Package, Printer, Send, Stamp, Truck, Zap } from "lucide-react";
+import { CheckCircle2, FlaskConical, Hammer, Package, Palette, Send, Truck, Zap } from "lucide-react";
 import { ButtonLink } from "@/components/Button";
-import { Container, LightPhotoBanner, SectionHeading } from "@/components/Section";
-import { PLACEHOLDER } from "@/data/site";
+import { Container, PageBanner, SectionHeading } from "@/components/Section";
+import { CTA_LABEL, DEFAULT_OG_IMAGE, MOQ_TEXT } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Private Label Manufacturing from Sialkot | Hunar Sialkot",
   description:
-    "How private label works at Hunar: send your logo, approve a sample, then production and worldwide shipping. Printing, embossing, laser engraving and custom packaging.",
+    "How private label works at Hunar: send your logo, approve a sample, then production and worldwide shipping. Laser-engraved logo, pouch included, branded boxes on request. MOQ 50 pieces.",
   alternates: { canonical: "/private-label" },
-  openGraph: { images: ["/images/private-label.webp"] },
+  openGraph: { images: [DEFAULT_OG_IMAGE] },
 };
 
 const steps = [
-  { icon: Send, title: "1. Send your logo", text: "Send your logo (vector if possible), brand colours and the products you want." },
-  { icon: FlaskConical, title: "2. Sample", text: "We produce a branded sample and ship it to you for approval." },
-  { icon: CheckCircle2, title: "3. Approve", text: "You confirm materials, sizes, branding and packaging, and place your order." },
-  { icon: Truck, title: "4. Production & shipping", text: "We manufacture, quality-check and ship worldwide with tracking." },
+  { icon: Send, title: "1. Send your logo", text: "Send your logo (vector if possible), brand colors and the styles you want." },
+  { icon: FlaskConical, title: "2. Sample", text: "Samples are available on request: we make a branded sample and ship it to you for approval." },
+  { icon: CheckCircle2, title: "3. Approve", text: "You confirm styles, finishes, branding and packaging, and place your order." },
+  { icon: Truck, title: "4. Production & shipping", text: "We manufacture and test every piece, send you photos and video before dispatch, and ship worldwide." },
 ];
 
 const branding = [
-  { icon: Printer, title: "Printing", text: "Screen print, heat transfer or sublimation on gloves, shorts, gis and rash guards." },
-  { icon: Stamp, title: "Embossing", text: "Debossed or embossed logos on leather gloves, jackets and straps." },
-  { icon: Zap, title: "Laser engraving", text: "Permanent, crisp engraving on scissors, tweezers and beauty tools." },
-  { icon: Package, title: "Custom packaging", text: "Branded boxes, pouches, hang-tags, woven labels and instruction cards." },
+  { icon: Zap, title: "Laser engraving", text: "Your logo laser-engraved on lash tweezers, brow tweezers and nail tools. Permanent and crisp." },
+  { icon: Palette, title: "Finishes & colors", text: "Satin, mirror, rose gold, matte black, pink, mint and other colored coatings." },
+  { icon: Package, title: "Pouch included", text: "Every order comes with a pouch. Branded boxes are available on request." },
+  { icon: FlaskConical, title: "Mixed styles", text: "Isolation, L-shape, 45° and 90° volume, mega volume, fiber tip, slanted and pointed brow tweezers in one order." },
 ];
 
 const specs = [
-  ["Minimum order (MOQ)", PLACEHOLDER],
-  ["Sample lead time", PLACEHOLDER],
-  ["Production lead time", PLACEHOLDER],
-  ["Sample cost", PLACEHOLDER],
-  ["Payment terms", PLACEHOLDER],
-  ["Shipping", "Worldwide, courier or freight"],
+  ["Minimum order (MOQ)", MOQ_TEXT],
+  ["Samples", "Available on request"],
+  ["Pricing", "Catalogue and pricing on request"],
+  ["Before dispatch", "Photos and video of every order"],
+  ["Shipping", "Worldwide, quoted per order"],
 ];
 
 const faqs = [
-  { q: "What is your minimum order quantity?", a: `MOQs depend on the product and the level of customisation. Typical MOQ: ${PLACEHOLDER}. Tell us what you need and we will confirm in your quote.` },
-  { q: "Can I get a sample before ordering?", a: "Yes. We work samples-first so you can check materials, fit and branding before bulk production. Sample timing and cost: " + PLACEHOLDER + "." },
+  { q: "What is your minimum order quantity?", a: `MOQ is ${MOQ_TEXT}. You can mix lash tweezer styles, brow tweezers and nail tools in one order.` },
+  { q: "Can I get a sample before ordering?", a: "Yes. Samples are available on request, so you can check the tips, finish and engraving before bulk production." },
   { q: "What file format should my logo be in?", a: "Vector files (AI, EPS, SVG or PDF) are best. A high-resolution PNG also works, and our team can help prepare your artwork." },
-  { q: "Do you ship internationally?", a: "Yes. We ship to the UK, USA, EU, the Gulf and worldwide by courier or freight. We help with the documents you need." },
-  { q: "Can you make my own design or pattern?", a: "Yes. Send a tech pack, sketch or reference photos and we will quote on developing it, or choose from our existing blocks." },
-  { q: "How do I pay?", a: `Payment terms are confirmed in your quote: ${PLACEHOLDER}.` },
+  { q: "Do you ship internationally?", a: "Yes. We ship worldwide, quoted per order, and we help with the documents you need." },
+  { q: "Do I get to see my order before it ships?", a: "Yes. You receive photos and video of every order before dispatch." },
+  { q: "What about prices?", a: "Catalogue and pricing on request. Send us the styles and quantities and we reply with a quote." },
 ];
 
 export default function PrivateLabelPage() {
   return (
     <>
-      <LightPhotoBanner
+      <PageBanner
         eyebrow="Private label"
         title="Your brand. Our workshop."
-        text="Launch or grow your own label with products made in Sialkot, branded your way, with a low minimum order."
-        image="/images/private-label.webp"
-        alt="A workbench with black boxing gloves, leather swatches, a logo sheet, tweezers and shipping boxes"
+        text="Launch or grow your own tweezer and nail tool line, made in Sialkot with your logo laser-engraved and a pouch included."
       />
 
       <section className="py-16 md:py-24">
@@ -88,12 +85,12 @@ export default function PrivateLabelPage() {
       <section className="py-16 md:py-24">
         <Container className="grid gap-12 md:grid-cols-2">
           <div>
-            <SectionHeading eyebrow="At a glance" title="MOQ & lead times" text="Exact numbers depend on the product and branding method. Request a quote for a firm figure." />
+            <SectionHeading eyebrow="At a glance" title="MOQ, samples & shipping" text="Request the catalogue and pricing for a firm quote." />
             <dl className="mt-8 border-t border-line">
               {specs.map(([k, v]) => (
                 <div key={k} className="flex justify-between gap-4 py-4 border-b border-line text-sm">
                   <dt className="label">{k}</dt>
-                  <dd className={v === PLACEHOLDER ? "text-mute" : "font-bold"}>{v}</dd>
+                  <dd className="font-bold text-right">{v}</dd>
                 </div>
               ))}
             </dl>
@@ -119,9 +116,9 @@ export default function PrivateLabelPage() {
         <Container className="py-16 text-center">
           <Hammer className="mx-auto" size={28} />
           <h2 className="mt-4 text-2xl md:text-4xl font-extrabold uppercase tracking-tight">Start with a sample</h2>
-          <p className="mt-4 text-white/70 max-w-xl mx-auto">Send us your logo and the product you have in mind.</p>
+          <p className="mt-4 text-white/70 max-w-xl mx-auto">Send us your logo and the styles you have in mind.</p>
           <div className="mt-8">
-            <ButtonLink href="/quote" variant="solid-light">Get a quote</ButtonLink>
+            <ButtonLink href="/quote" variant="solid-light">{CTA_LABEL}</ButtonLink>
           </div>
         </Container>
       </section>

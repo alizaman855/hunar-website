@@ -2,7 +2,8 @@ import Link from "next/link";
 import { Mail, MapPin, MessageCircle } from "lucide-react";
 import Logo from "./Logo";
 import { InstagramIcon } from "./Icons";
-import { SITE } from "@/data/site";
+import { categories } from "@/data/categories";
+import { CTA_LABEL, SITE } from "@/data/site";
 
 const col = "label text-white/50 mb-5";
 const link = "block py-1.5 text-sm text-white/85 hover:text-white";
@@ -14,24 +15,23 @@ export default function Footer() {
         <div>
           <Logo light />
           <p className="mt-6 text-sm text-white/70 leading-relaxed max-w-xs">
-            Private-label manufacturer in Sialkot, Pakistan. Fight gear, leather and instruments for gyms, brands and shops worldwide.
+            Private-label lash tweezers, brow tweezers and nail tools, made in Sialkot, Pakistan for lash academies, supply stores, beauty brands and salons.
           </p>
         </div>
 
         <div>
           <h3 className={col}>Shop the range</h3>
-          <Link href="/fight-gear" className={link}>Fight Gear</Link>
-          <Link href="/instruments" className={link}>Instruments</Link>
-          <Link href="/leather" className={link}>Leather</Link>
+          {categories.map((c) => (
+            <Link key={c.slug} href={`/${c.slug}`} className={link}>{c.name}</Link>
+          ))}
           <Link href="/private-label-lash-tweezers" className={link}>Private Label Lash Tweezers</Link>
-          <Link href="/custom-barber-scissors-manufacturer-sialkot" className={link}>Barber Scissors Manufacturer</Link>
         </div>
 
         <div>
           <h3 className={col}>Company</h3>
           <Link href="/private-label" className={link}>Private Label</Link>
           <Link href="/about" className={link}>About</Link>
-          <Link href="/quote" className={link}>Get a Quote</Link>
+          <Link href="/quote" className={link}>{CTA_LABEL}</Link>
           <Link href="/contact" className={link}>Contact</Link>
         </div>
 

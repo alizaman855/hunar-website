@@ -4,7 +4,7 @@ import { SITE, whatsappLink } from "@/data/site";
 export default function WhatsAppFloat() {
   return (
     <a
-      href={whatsappLink("Hi Hunar, I'd like to know more about private-label products.")}
+      href={whatsappLink("Hi Hunar, I'd like the catalogue and pricing for your private-label lash and brow tweezers.")}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Chat on WhatsApp ${SITE.whatsappNumber}`}

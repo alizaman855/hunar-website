@@ -1,4 +1,5 @@
 import type { CategorySlug } from "./categories";
+import { isActiveCategory, MOQ_TEXT as MOQ } from "./site";
 
 export type Product = {
   slug: string; // url: /product/<slug>
@@ -10,8 +11,25 @@ export type Product = {
   moq?: string; // e.g. "50 pairs" — shows [PLACEHOLDER] if empty
   images: string[]; // 1–6 paths under /images/<category>/ (first = main)
   featured?: boolean; // show on home page
+  hidden?: boolean; // keep the data but never show it (e.g. placeholder-only photos). Remove the flag once real photos exist.
   fit?: "contain" | ("cover" | "contain")[]; // "contain" for images with text so nothing is cropped; an array sets it per image
 };
+
+const LASH_OPTIONS = [
+  "Japanese stainless steel, hand-finished and tip-tested",
+  "Anti-slip grip",
+  "Custom colors and finishes",
+  "Laser-engraved logo",
+  "Pouch included",
+];
+
+const BROW_OPTIONS = [
+  "Stainless steel",
+  "Hand-aligned tips",
+  "Custom finishes",
+  "Laser-engraved logo",
+  "Pouch included",
+];
 
 /**
  * EDIT THIS FILE TO ADD PRODUCTS.
@@ -19,7 +37,8 @@ export type Product = {
  * (see public/images/README.md). Run `npm run optimize-images` after adding photos.
  * All photos below are PLACEHOLDERS — replace them with your own.
  */
-export const products: Product[] = [
+/** Every product, including hidden ones. Use `products` (visible only) in the UI. */
+export const allProducts: Product[] = [
   // ---------- FIGHT GEAR ----------
   {
     slug: "olive-leather-boxing-gloves",
@@ -136,7 +155,57 @@ export const products: Product[] = [
     featured: true,
   },
 
-  // ---------- INSTRUMENTS ----------
+  // ---------- INSTRUMENTS: catalogue (real photos) ----------
+  {
+    slug: "straight-isolation-lash-tweezers",
+    name: "Straight Isolation Lash Tweezers",
+    category: "instruments",
+    type: "Lash tweezers",
+    description: "A fine straight tip for isolating natural lashes and placing classic lashes.",
+    options: LASH_OPTIONS,
+    moq: MOQ,
+    images: ["/images/instruments/straight-isolation-lash-tweezers-main.webp"],
+    fit: "contain",
+    featured: true,
+  },
+  {
+    slug: "curved-isolation-lash-tweezers",
+    name: "Curved Isolation Lash Tweezers",
+    category: "instruments",
+    type: "Lash tweezers",
+    description: "A curved tip for isolation and classic lashing, with clear visibility at the lash line.",
+    options: LASH_OPTIONS,
+    moq: MOQ,
+    images: ["/images/instruments/curved-isolation-lash-tweezers-main.webp"],
+    fit: "contain",
+    featured: true,
+  },
+  {
+    slug: "slanted-brow-tweezers",
+    name: "Slanted Brow Tweezers",
+    category: "instruments",
+    type: "Brow tweezers",
+    description: "A precision slanted tip for brow shaping and stray hairs.",
+    options: BROW_OPTIONS,
+    moq: MOQ,
+    images: ["/images/instruments/slanted-brow-tweezers-main.webp"],
+    fit: "contain",
+    featured: true,
+  },
+  {
+    slug: "pointed-brow-tweezers",
+    name: "Pointed Brow Tweezers",
+    category: "instruments",
+    type: "Brow tweezers",
+    description: "A needle-point tip for ingrown and fine hairs.",
+    options: BROW_OPTIONS,
+    moq: MOQ,
+    images: ["/images/instruments/pointed-brow-tweezers-main.webp"],
+    fit: "contain",
+    featured: true,
+  },
+
+  // ---------- INSTRUMENTS: lash tweezer sets ----------
   {
     slug: "pink-butterfly-lash-tweezer-set",
     name: "Pink Butterfly Lash Tweezer Set (5 pcs)",
@@ -151,10 +220,12 @@ export const products: Product[] = [
       "Heart-cut end with butterfly charm",
       "Pink coating, other colors available",
       "Custom logo engraving",
-      "Low MOQ · Samples available",
+      "Samples available on request",
     ],
-    images: ["/products/instruments/pink-set-1.webp", "/products/instruments/pink-set-2.webp"],
-    fit: ["contain", "cover"],
+    moq: MOQ,
+    images: ["/products/instruments/pink-set-1.webp", "/products/instruments/pink-set-2.webp", "/images/instruments/pink-butterfly-lash-tweezer-set-collection.webp"],
+    fit: ["contain", "cover", "contain"],
+    featured: true,
   },
   {
     slug: "mint-lash-tweezer-set",
@@ -169,9 +240,10 @@ export const products: Product[] = [
       "Mint color coating",
       "Custom logo engraving, colors and branded pouch",
     ],
-    moq: "On request",
-    images: ["/products/instruments/mint-set-1.webp", "/products/instruments/mint-set-2.webp"],
+    moq: MOQ,
+    images: ["/products/instruments/mint-set-1.webp", "/products/instruments/mint-set-2.webp", "/images/instruments/mint-lash-tweezer-set-case.webp"],
     fit: "contain",
+    featured: true,
   },
   {
     slug: "black-fiber-tip-lash-tweezer-set",
@@ -188,14 +260,17 @@ export const products: Product[] = [
       "Black coating",
       "Custom logo engraving, colors and branded box",
     ],
-    moq: "On request",
+    moq: MOQ,
     images: [
       "/products/instruments/fiber-tip-set-1.jpg",
       "/products/instruments/fiber-tip-set-2.jpg",
       "/products/instruments/fiber-tip-set-3.jpg",
+      "/images/instruments/black-fiber-tip-lash-tweezer-set-box.webp",
     ],
+    featured: true,
   },
   {
+    hidden: true, // placeholder photos only: un-hide once real photos are added
     slug: "rose-gold-eyelash-extension-tweezers-set",
     name: "Rose Gold Eyelash Extension Tweezers Set",
     category: "instruments",
@@ -212,6 +287,7 @@ export const products: Product[] = [
     featured: true,
   },
   {
+    hidden: true, // placeholder photos only: un-hide once real photos are added
     slug: "professional-barber-scissors",
     name: "Professional Barber Scissors",
     category: "instruments",
@@ -228,6 +304,7 @@ export const products: Product[] = [
     featured: true,
   },
   {
+    hidden: true, // placeholder photos only: un-hide once real photos are added
     slug: "hair-thinning-shears",
     name: "Hair Thinning Shears",
     category: "instruments",
@@ -244,6 +321,7 @@ export const products: Product[] = [
     featured: true,
   },
   {
+    hidden: true, // placeholder photos only: un-hide once real photos are added
     slug: "professional-cuticle-nippers",
     name: "Professional Cuticle Nippers",
     category: "instruments",
@@ -260,6 +338,9 @@ export const products: Product[] = [
     featured: true,
   },
 ];
+
+/** Products shown on the site: active category and not hidden. */
+export const products: Product[] = allProducts.filter((p) => isActiveCategory(p.category) && !p.hidden);
 
 export function getProduct(slug: string) {
   return products.find((p) => p.slug === slug);

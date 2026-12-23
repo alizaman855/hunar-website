@@ -35,7 +35,7 @@ export default function Gallery({ images, name, fit }: { images: Img[]; name: st
               onClick={() => goTo(i)}
               aria-label={`Show image ${i + 1} of ${images.length}`}
               aria-current={i === index}
-              className={`relative aspect-[4/5] bg-soft border ${i === index ? "border-ink" : "border-transparent hover:border-line"}`}
+              className={`relative aspect-[4/5] bg-white border ${i === index ? "border-ink" : "border-transparent hover:border-line"}`}
             >
               <AppImage img={im} alt="" sizes="88px" className={`h-full w-full ${fitClass(fit, i)}`} />
             </button>
@@ -47,7 +47,7 @@ export default function Gallery({ images, name, fit }: { images: Img[]; name: st
         <div
           ref={track}
           onScroll={onScroll}
-          className="flex overflow-x-auto snap-x snap-mandatory no-scrollbar bg-soft"
+          className="flex overflow-x-auto snap-x snap-mandatory no-scrollbar bg-white"
           aria-roledescription="carousel"
           aria-label={`${name} photos`}
         >

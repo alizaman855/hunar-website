@@ -1,49 +1,49 @@
 import type { Metadata } from "next";
 import SeoLanding, { type Landing } from "@/components/SeoLanding";
-import { PLACEHOLDER } from "@/data/site";
 
-const title = "Private Label Lash Tweezers | Hunar Sialkot";
+import { DEFAULT_OG_IMAGE, MOQ_TEXT } from "@/data/site";
+
+const title = "Private Label Lash Tweezers | Hunar Instruments, Sialkot";
 const description =
-  "Private label eyelash extension tweezers made in Sialkot, Pakistan. Laser-engraved logo, rose gold, black or rainbow finishes, custom cases and pouches. Low MOQ, samples first.";
+  "Private label lash tweezers made in Sialkot, Pakistan: isolation, L-shape, 45° and 90° volume, mega volume and fiber tip. Laser-engraved logo, pouch included, MOQ 50 pieces, samples on request.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/private-label-lash-tweezers" },
-  openGraph: { title, description, images: ["/images/instruments/rose-gold-eyelash-extension-tweezers-set-main.webp"] },
+  openGraph: { title, description, images: [DEFAULT_OG_IMAGE] },
 };
 
 const data: Landing = {
   eyebrow: "Private label · Lash tools",
   h1: "Private label lash tweezers",
   intro:
-    "Build your own lash tweezer line. We make precision eyelash extension tweezers in Sialkot with your logo laser-engraved, your choice of finish and your own case, in small first runs.",
-  productsTitle: "Lash tweezers and tool sets",
+    "Build your own lash tweezer line. We make lash tweezers in Sialkot from Japanese stainless steel, hand-finished and tested piece by piece, with your logo laser-engraved and a pouch included.",
+  productsTitle: "Lash tweezers and tweezer sets",
   productTypes: ["Lash tweezers"],
-  customiseTitle: "What you can customise",
+  customiseTitle: "What you can customize",
   customise: [
-    { title: "Tip styles", text: "Straight isolation, curved, volume and boot-style tips. Tell us the lash technique and we recommend the shape." },
-    { title: "Finishes & colours", text: "Rose gold, black, silver, rainbow titanium and more. Send a colour reference and we match it." },
+    { title: "Tip styles", text: "Isolation (straight and curved), L-shape, 45° and 90° volume, mega volume and fiber tip. Tell us the lash technique and we recommend the shape." },
+    { title: "Finishes & colors", text: "Satin, mirror, rose gold, matte black, pink, mint and other colored coatings. Send a color reference and we match it." },
     { title: "Laser engraving", text: "Your logo or brand name engraved on the handle. Crisp, permanent and does not wear off with cleaning." },
-    { title: "Cases & pouches", text: "Branded cases, pouches or boxes, packed so each set is ready to sell." },
-    { title: "Sets & kits", text: "Single tweezers or multi-piece sets (isolation + volume), with your packaging." },
-    { title: "Fine alignment", text: "Tips are aligned and checked by hand so lashes pick up cleanly. Samples first so you can test." },
+    { title: "Pouch & boxes", text: "A pouch is included with every order. Branded boxes are available on request." },
+    { title: "Sets & mixed styles", text: "Single tweezers or multi-piece sets. Mixed styles are allowed within the 50-piece minimum." },
+    { title: "Fine alignment", text: "Tips are aligned and tested piece by piece so lashes pick up cleanly. Samples are available on request." },
   ],
   why: {
-    title: "Made where precision tools have been made for generations",
+    title: "Made where professional beauty instruments are made",
     text: [
-      "Sialkot is one of the world's best-known centres for stainless steel instruments. Our lash tweezers are produced by makers who work on precision tips every day.",
-      `You can start with a small order: typical MOQ ${PLACEHOLDER}, sample lead time ${PLACEHOLDER}. We confirm exact numbers in your quote.`,
+      "Sialkot, Pakistan is where most of the world's professional beauty instruments are made. Our lash tweezers are produced by makers who work on precision tips every day.",
+      `MOQ ${MOQ_TEXT}. You get photos and video of every order before dispatch. Catalogue and pricing on request.`,
     ],
   },
   faqs: [
-    { q: "What is the MOQ for private label lash tweezers?", a: `MOQ depends on the model and branding. Typical MOQ: ${PLACEHOLDER}. Request a quote and we confirm it.` },
-    { q: "Can I get a sample before ordering?", a: `Yes. We make a branded sample first so you can test the tips and finish. Sample time and cost: ${PLACEHOLDER}.` },
+    { q: "What is the MOQ for private label lash tweezers?", a: `MOQ is ${MOQ_TEXT}.` },
+    { q: "Can I get a sample before ordering?", a: "Yes. Samples are available on request, so you can test the tips and finish." },
     { q: "What logo file do you need for engraving?", a: "A vector file (AI, EPS, SVG or PDF) is best. A clear high-resolution PNG also works." },
-    { q: "Can you match my brand colour?", a: "We offer standard finishes such as rose gold, black, silver and rainbow, and can discuss custom colours. Send a reference." },
-    { q: "Do you ship worldwide?", a: "Yes. We ship to the UK, USA, EU, the Gulf and worldwide by courier or freight." },
+    { q: "Can you match my brand color?", a: "We offer satin, mirror, rose gold, matte black, pink, mint and other colored coatings. Send a reference and we will advise." },
+    { q: "Do you ship worldwide?", a: "Yes. Shipping is worldwide and quoted per order." },
   ],
-  relatedLink: { href: "/custom-barber-scissors-manufacturer-sialkot", label: "custom barber scissors" },
 };
 
 export default function Page() {

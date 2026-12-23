@@ -9,7 +9,7 @@ import { Container, SectionHeading } from "@/components/Section";
 import { ProductGrid } from "@/components/ProductCard";
 import { getCategory } from "@/data/categories";
 import { getProduct, getRelatedProducts, products } from "@/data/products";
-import { PLACEHOLDER, SITE, whatsappLink } from "@/data/site";
+import { CTA_LABEL, MOQ_TEXT, PRICING_NOTE, SITE, whatsappLink } from "@/data/site";
 import { toView } from "@/lib/images";
 
 type Params = { slug: string };
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const p = getProduct((await params).slug);
   if (!p) return {};
   const title = `${p.name} | Private Label | Hunar Sialkot`;
-  const description = `${p.description} Custom branding, low MOQ, worldwide shipping from Sialkot, Pakistan.`.slice(0, 300);
+  const description = `${p.description} Made in Sialkot, Pakistan. Your logo laser-engraved, MOQ 50 pieces, samples on request, worldwide shipping.`.slice(0, 300);
   return {
     title,
     description,
@@ -54,7 +54,7 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
     manufacturer: { "@type": "Organization", name: "Hunar", url: SITE.url },
   };
 
-  const waMessage = `Hi Hunar, I'm interested in "${product.name}" (${url}). Could you share details on MOQ and custom branding?`;
+  const waMessage = `Hi Hunar, I'm interested in "${product.name}" (${url}). Could you share the catalogue, pricing and custom branding details?`;
 
   return (
     <>
@@ -85,12 +85,16 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
 
             <dl className="mt-8 border-t border-line py-4 flex items-center justify-between text-sm">
               <dt className="label">Minimum order</dt>
-              <dd className={product.moq ? "font-bold" : "text-mute"}>{product.moq || PLACEHOLDER}</dd>
+              <dd className="font-bold text-right">{product.moq || MOQ_TEXT}</dd>
             </dl>
-            <p className="border-t border-line pt-4 text-sm text-mute">Samples available before bulk production.</p>
+            <ul className="border-t border-line pt-4 space-y-2 text-sm text-mute">
+              <li>{PRICING_NOTE}.</li>
+              <li>Samples available on request. Photos and video of every order before dispatch.</li>
+              <li>Shipping worldwide, quoted per order.</li>
+            </ul>
 
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
-              <ButtonLink href={`/quote?product=${product.slug}`} className="sm:flex-1">Request quote</ButtonLink>
+              <ButtonLink href={`/quote?product=${product.slug}`} className="sm:flex-1">{CTA_LABEL}</ButtonLink>
               <ButtonAnchor href={whatsappLink(waMessage)} target="_blank" rel="noopener noreferrer" variant="outline" className="sm:flex-1">
                 <MessageCircle size={16} /> WhatsApp us
               </ButtonAnchor>

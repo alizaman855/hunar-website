@@ -5,19 +5,19 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import JsonLd from "@/components/JsonLd";
-import { SITE } from "@/data/site";
+import { DEFAULT_OG_IMAGE, NAV, SITE } from "@/data/site";
 
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: "Custom Fight Gear, Leather & Instruments Manufacturer | Hunar Sialkot",
+  title: "Private Label Lash & Brow Tweezers and Cuticle Nippers | Hunar Instruments, Sialkot",
   description:
-    "Hunar is a Sialkot, Pakistan manufacturer of private-label boxing gloves, leather jackets and professional instruments. Low MOQ, samples first, worldwide shipping.",
+    "Hunar makes private-label lash tweezers, brow tweezers, cuticle scissors and nippers in Sialkot, Pakistan. Japanese stainless steel, your logo laser-engraved, MOQ 50 pieces, worldwide shipping.",
   openGraph: {
     type: "website",
     siteName: "Hunar Sialkot",
-    images: ["/images/site/og-default.webp"],
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "./" },
@@ -33,7 +33,7 @@ const organization = {
   url: SITE.url,
   email: SITE.email,
   description:
-    "Manufacturer of private-label fight gear, leather goods and professional instruments in Sialkot, Pakistan.",
+    "Manufacturer of private-label lash tweezers, brow tweezers, cuticle scissors and nippers in Sialkot, Pakistan.",
   address: { "@type": "PostalAddress", addressLocality: "Sialkot", addressCountry: "PK" },
   contactPoint: [
     { "@type": "ContactPoint", contactType: "sales", email: SITE.email, telephone: "+923227690682", availableLanguage: ["English", "Urdu"] },
@@ -46,7 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={manrope.variable}>
       <body className="min-h-screen flex flex-col">
         <JsonLd data={organization} />
-        <Header />
+        <Header nav={NAV} />
         <main className="flex-1">{children}</main>
         <Footer />
         <WhatsAppFloat />

@@ -3,11 +3,11 @@ import { Mail, MapPin, MessageCircle } from "lucide-react";
 import { ButtonLink } from "@/components/Button";
 import { Container, PageBanner } from "@/components/Section";
 import { InstagramIcon } from "@/components/Icons";
-import { SITE } from "@/data/site";
+import { CTA_LABEL, SITE } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Contact Hunar | Sialkot, Pakistan",
-  description: "Contact Hunar Sialkot by email, WhatsApp or Instagram for private-label fight gear, leather and instruments.",
+  description: "Contact Hunar Sialkot by email, WhatsApp or Instagram for private-label lash tweezers, brow tweezers and nail tools.",
   alternates: { canonical: "/contact" },
 };
 
@@ -16,7 +16,7 @@ const box = "border border-line p-7";
 export default function ContactPage() {
   return (
     <>
-      <PageBanner eyebrow="Contact" title="Talk to Hunar" text="The fastest way to reach us is WhatsApp. For detailed enquiries, send a quote request." />
+      <PageBanner eyebrow="Contact" title="Talk to Hunar" text="The fastest way to reach us is WhatsApp. For detailed enquiries, request the catalogue and pricing." />
       <section className="py-16 md:py-20">
         <Container className="grid gap-5 md:grid-cols-2">
           <div className={box}>
@@ -49,7 +49,7 @@ export default function ContactPage() {
           </div>
         </Container>
         <Container className="mt-10 text-center">
-          <ButtonLink href="/quote">Request a quote</ButtonLink>
+          <ButtonLink href="/quote">{CTA_LABEL}</ButtonLink>
         </Container>
       </section>
     </>

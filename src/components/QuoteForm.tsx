@@ -6,7 +6,6 @@ import { useSearchParams } from "next/navigation";
 import { CheckCircle2 } from "lucide-react";
 import { submitQuote, type QuoteState } from "@/app/quote/actions";
 import { countries, priorityCountries } from "@/data/countries";
-import { SITE } from "@/data/site";
 
 type Opt = { slug: string; name: string; category: string };
 
@@ -27,11 +26,34 @@ function Field({ label, error, children, optional }: { label: string; error?: st
 
 const initial: QuoteState = { status: "idle" };
 
-export default function QuoteForm({ lines, products }: { lines: { slug: string; name: string }[]; products: Opt[] }) {
+/** Made to order, no product page yet (no real photos). Sent to us inside the message text. */
+const MADE_TO_ORDER = [
+  { value: "mto:cuticle-scissors", label: "Cuticle scissors (made to order, photos on request)" },
+  { value: "mto:nail-nippers", label: "Cuticle & nail nippers (made to order, photos on request)" },
+];
+
+export default function QuoteForm({
+  lines,
+  products,
+  whatsappUrl,
+}: {
+  lines: { slug: string; name: string }[];
+  products: Opt[];
+  whatsappUrl: string;
+}) {
   const params = useSearchParams();
   const preset = products.find((p) => p.slug === params.get("product"));
-  const [state, action, pending] = useActionState(submitQuote, initial);
-  const [line, setLine] = useState(preset?.category ?? "");
+  const [state, formAction, pending] = useActionState(submitQuote, initial);
+  // Made-to-order picks have no product page: move them into the message so the email still says what was asked for.
+  const action = (fd: FormData) => {
+    const pick = MADE_TO_ORDER.find((m) => m.value === fd.get("product"));
+    if (pick) {
+      fd.set("product", "");
+      fd.set("message", `Interested in: ${pick.label.split(" (")[0]}\n\n${String(fd.get("message") ?? "")}`.trim());
+    }
+    return formAction(fd);
+  };
+  const [line, setLine] = useState(preset?.category ?? (lines.length === 1 ? lines[0].slug : ""));
   const [product, setProduct] = useState(preset?.slug ?? "");
   const v = state.values ?? {};
   const e = state.fieldErrors ?? {};
@@ -46,7 +68,7 @@ export default function QuoteForm({ lines, products }: { lines: { slug: string; 
         </p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
           <Link href="/" className="bg-ink text-white border border-ink px-7 py-3.5 text-xs font-bold uppercase tracking-[0.08em]">Back to home</Link>
-          <a href={SITE.whatsappUrl} className="border border-ink px-7 py-3.5 text-xs font-bold uppercase tracking-[0.08em]">WhatsApp us</a>
+          <a href={whatsappUrl} className="border border-ink px-7 py-3.5 text-xs font-bold uppercase tracking-[0.08em]">WhatsApp us</a>
         </div>
       </div>
     );
@@ -90,23 +112,27 @@ export default function QuoteForm({ lines, products }: { lines: { slug: string; 
           <input name="whatsapp" type="tel" autoComplete="tel" placeholder="+44 ..." defaultValue={v.whatsapp} className={input} />
         </Field>
         <Field label="Quantity needed" error={e.quantity}>
-          <input name="quantity" required placeholder="e.g. 100 pairs" defaultValue={v.quantity} className={input} />
+          <input name="quantity" required placeholder="e.g. 50 pieces, mixed styles" defaultValue={v.quantity} className={input} />
         </Field>
-        <Field label="Product line" error={e.line}>
-          <select
-            name="line"
-            required
-            value={line}
-            onChange={(ev) => {
-              setLine(ev.target.value);
-              setProduct("");
-            }}
-            className={input}
-          >
-            <option value="" disabled>Select product line</option>
-            {lines.map((l) => <option key={l.slug} value={l.slug}>{l.name}</option>)}
-          </select>
-        </Field>
+        {lines.length === 1 ? (
+          <input type="hidden" name="line" value={lines[0].slug} />
+        ) : (
+          <Field label="Product line" error={e.line}>
+            <select
+              name="line"
+              required
+              value={line}
+              onChange={(ev) => {
+                setLine(ev.target.value);
+                setProduct("");
+              }}
+              className={input}
+            >
+              <option value="" disabled>Select product line</option>
+              {lines.map((l) => <option key={l.slug} value={l.slug}>{l.name}</option>)}
+            </select>
+          </Field>
+        )}
         <Field label="Product" optional>
           <select
             name="product"
@@ -120,6 +146,7 @@ export default function QuoteForm({ lines, products }: { lines: { slug: string; 
           >
             <option value="">Not sure yet / other</option>
             {visible.map((p) => <option key={p.slug} value={p.slug}>{p.name}</option>)}
+            {MADE_TO_ORDER.map((m) => <option key={m.value} value={m.value}>{m.label}</option>)}
           </select>
         </Field>
       </div>
@@ -147,7 +174,7 @@ export default function QuoteForm({ lines, products }: { lines: { slug: string; 
       </Field>
 
       <Field label="Message" optional>
-        <textarea name="message" rows={5} defaultValue={v.message} placeholder="Sizes, colours, materials, target price, deadline…" className={input} />
+        <textarea name="message" rows={5} defaultValue={v.message} placeholder="Styles, colors, finishes, pouch or box, deadline…" className={input} />
       </Field>
 
       <button
@@ -155,7 +182,7 @@ export default function QuoteForm({ lines, products }: { lines: { slug: string; 
         disabled={pending}
         className="w-full sm:w-auto bg-ink text-white border border-ink px-10 py-4 text-xs font-bold uppercase tracking-[0.08em] hover:bg-white hover:text-ink transition-colors disabled:opacity-50"
       >
-        {pending ? "Sending…" : "Send quote request"}
+        {pending ? "Sending…" : "Request catalogue & pricing"}
       </button>
     </form>
   );

@@ -6,7 +6,7 @@ export default function ProductCard({ product, priority = false }: { product: Pr
   const [main, second] = product.imgs;
   return (
     <article className="group">
-      <Link href={`/product/${product.slug}`} className="block relative aspect-[4/5] bg-soft overflow-hidden" aria-label={product.name}>
+      <Link href={`/product/${product.slug}`} className="block relative aspect-[4/5] bg-white border border-line overflow-hidden" aria-label={product.name}>
         <AppImage
           img={main}
           alt={product.name}
@@ -19,7 +19,7 @@ export default function ProductCard({ product, priority = false }: { product: Pr
             img={second}
             alt=""
             sizes="(min-width: 1024px) 25vw, 50vw"
-            className={`absolute inset-0 h-full w-full ${fitClass(product.fit, 1)} bg-soft opacity-0 transition-opacity duration-300 group-hover:opacity-100`}
+            className={`absolute inset-0 h-full w-full ${fitClass(product.fit, 1)} bg-white opacity-0 transition-opacity duration-300 group-hover:opacity-100`}
           />
         )}
       </Link>
@@ -32,7 +32,7 @@ export default function ProductCard({ product, priority = false }: { product: Pr
           href={`/quote?product=${product.slug}`}
           className="mt-3 inline-block text-[0.6875rem] font-bold uppercase tracking-[0.08em] border-b border-ink pb-0.5 hover:text-gold hover:border-gold"
         >
-          Request quote
+          Request catalogue &amp; pricing
         </Link>
       </div>
     </article>

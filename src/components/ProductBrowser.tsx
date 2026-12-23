@@ -29,7 +29,7 @@ export default function ProductBrowser({ products, filters }: { products: Produc
       {shown.length ? (
         <ProductGrid products={shown} />
       ) : (
-        <p className="text-mute py-16 text-center">New {active.toLowerCase()} coming soon. <Link href="/quote" className="underline">Ask us for the full range</Link>.</p>
+        <p className="text-mute py-16 text-center">{active} are made to order (photos on request). <Link href="/quote" className="underline">Request catalogue &amp; pricing</Link>.</p>
       )}
     </div>
   );

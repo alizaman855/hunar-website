@@ -1,3 +1,5 @@
+import { isActiveCategory } from "./site";
+
 export type CategorySlug = "fight-gear" | "leather" | "instruments";
 
 export type Category = {
@@ -7,8 +9,8 @@ export type Category = {
   intro: string;
   /** Short line for the home page tile */
   tileText: string;
-  tileImage: string;
-  bannerImage: string;
+  tileImage?: string;
+  bannerImage?: string;
   /** "light-photo": bright photo banner, dark text on the left, no overlay */
   bannerStyle?: "light-photo";
   bannerAlt?: string;
@@ -22,7 +24,8 @@ export type Category = {
   filters?: string[];
 };
 
-export const categories: Category[] = [
+/** Every category, including hidden ones. Use `categories` (active only) in the UI. */
+export const allCategories: Category[] = [
   {
     slug: "fight-gear",
     name: "Fight Gear",
@@ -53,25 +56,17 @@ export const categories: Category[] = [
   {
     slug: "instruments",
     name: "Instruments",
-    tagline: "Precision tools for stylists, barbers and lash artists.",
+    tagline: "Lash tweezers, brow tweezers and nail tools, made in Sialkot.",
     intro:
-      "Barber scissors, thinning shears, eyelash extension tweezers and beauty tools — precision-finished and laser-engraved with your brand.",
-    tileText: "Scissors, tweezers & tools",
-    tileImage: "/images/tile-instruments.webp",
-    bannerImage: "/images/instruments.webp",
-    bannerStyle: "light-photo",
-    bannerAlt: "Barber scissors, thinning shears, lash tweezers and nippers on a shelf",
-    metaTitle: "Private Label Lash Tweezers & Barber Scissors | Hunar Sialkot",
+      "Isolation, L-shape, volume and fiber-tip lash tweezers, slanted and pointed brow tweezers, cuticle scissors and nippers. Japanese stainless steel, hand-finished and tested piece by piece, with your logo laser-engraved.",
+    tileText: "Lash & brow tweezers, nail tools",
+    bannerAlt: "Hunar lash and brow tweezers",
+    metaTitle: "Private Label Lash & Brow Tweezers and Cuticle Nippers | Hunar Instruments, Sialkot",
     metaDescription:
-      "Private-label eyelash extension tweezers, barber scissors, thinning shears, and beauty tools made in Sialkot, Pakistan. Laser-engraved branding, low MOQ.",
-    featuredTitle: "Precision instruments",
-    filters: ["Lash tweezers", "Barber scissors", "Thinning shears", "Beauty tools"],
-    range: [
-      "Barber scissors",
-      "Thinning shears",
-      "Eyelash extension tweezers",
-      "Beauty tools",
-    ],
+      "Private-label lash tweezers, brow tweezers, cuticle scissors and nippers made in Sialkot, Pakistan. Laser-engraved logo, pouch included, MOQ 50 pieces, samples on request.",
+    featuredTitle: "Lash & brow tweezers",
+    filters: ["Lash tweezers", "Brow tweezers", "Cuticle scissors", "Nippers"],
+    range: ["Lash tweezers", "Brow tweezers", "Cuticle scissors", "Cuticle & nail nippers"],
   },
   {
     slug: "leather",
@@ -92,6 +87,9 @@ export const categories: Category[] = [
   },
 ];
 
+export const categories: Category[] = allCategories.filter((c) => isActiveCategory(c.slug));
+
+/** Active categories only: hidden ones return undefined (pages then 404). */
 export function getCategory(slug: string) {
   return categories.find((c) => c.slug === slug);
 }

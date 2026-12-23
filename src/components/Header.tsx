@@ -5,9 +5,10 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { FileText, Menu, X } from "lucide-react";
 import Logo from "./Logo";
-import { NAV } from "@/data/site";
 
-export default function Header() {
+type NavItem = { href: string; label: string };
+
+export default function Header({ nav: NAV }: { nav: NavItem[] }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
@@ -24,7 +25,7 @@ export default function Header() {
   return (
     <>
       <div className="bg-ink text-white text-center label py-2.5 px-4">
-        Custom branding · Low MOQ · Worldwide shipping
+        Your logo laser-engraved · MOQ 50 pieces · Worldwide shipping
       </div>
 
       <header className="sticky top-0 z-40 bg-white border-b border-line">
@@ -47,7 +48,7 @@ export default function Header() {
             <div className="flex justify-end">
               <Link
                 href="/quote"
-                aria-label="Get a quote"
+                aria-label="Request catalogue and pricing"
                 className="md:hidden -mr-2 h-11 w-11 flex items-center justify-center"
               >
                 <FileText size={22} />
@@ -56,7 +57,7 @@ export default function Header() {
                 href="/quote"
                 className="hidden md:inline-block bg-ink text-white border border-ink px-6 py-2.5 text-[0.6875rem] font-bold uppercase tracking-[0.08em] hover:bg-white hover:text-ink transition-colors"
               >
-                Get a quote
+                Request catalogue &amp; pricing
               </Link>
             </div>
           </div>
@@ -119,7 +120,7 @@ export default function Header() {
               onClick={() => setOpen(false)}
               className="block text-center bg-ink text-white py-4 text-xs font-bold uppercase tracking-[0.08em]"
             >
-              Get a quote
+              Request catalogue &amp; pricing
             </Link>
           </div>
         </aside>

@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Hunar — Sialkot manufacturer",
+    name: "Hunar Instruments — Sialkot",
     short_name: "Hunar",
-    description: "Private-label fight gear, instruments and leather from Sialkot, Pakistan.",
+    description: "Private-label lash and brow tweezers and nail tools from Sialkot, Pakistan.",
     start_url: "/",
     display: "browser",
     background_color: "#ffffff",
