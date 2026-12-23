@@ -43,8 +43,8 @@ const makes = [
   },
   {
     title: "Cuticle scissors & nippers",
-    text: "Cuticle scissors, cuticle and nail nippers, made to order. Photos on request.",
-    image: null,
+    text: "Curved-tip cuticle scissors and double-spring nail nippers.",
+    image: "/images/instruments/cuticle-scissors-main.webp",
   },
 ];
 
@@ -107,18 +107,12 @@ export default function HomePage() {
             {makes.map((m) => (
               <Link key={m.title} href="/instruments" className="group block">
                 <div className="relative aspect-[4/3] overflow-hidden border border-line bg-white">
-                  {m.image ? (
-                    <AppImage
-                      img={img(m.image)}
-                      alt={m.title}
-                      sizes="(min-width: 768px) 33vw, 100vw"
-                      className="absolute inset-0 h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                  ) : (
-                    <div className="absolute inset-0 flex items-center justify-center p-8 text-center">
-                      <p className="label text-mute">Made to order · photos on request</p>
-                    </div>
-                  )}
+                  <AppImage
+                    img={img(m.image)}
+                    alt={m.title}
+                    sizes="(min-width: 768px) 33vw, 100vw"
+                    className="absolute inset-0 h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
                 </div>
                 <div className="flex items-start justify-between gap-4 pt-5">
                   <div>

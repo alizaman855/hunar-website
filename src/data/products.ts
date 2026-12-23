@@ -23,6 +23,14 @@ const LASH_OPTIONS = [
   "Pouch included",
 ];
 
+const NAIL_OPTIONS = [
+  "Japanese stainless steel",
+  "Hand-sharpened and tested",
+  "Satin, mirror, rose gold or matte black finish",
+  "Laser-engraved logo",
+  "Pouch included",
+];
+
 const BROW_OPTIONS = [
   "Stainless steel",
   "Hand-aligned tips",
@@ -201,6 +209,31 @@ export const allProducts: Product[] = [
     options: BROW_OPTIONS,
     moq: MOQ,
     images: ["/images/instruments/pointed-brow-tweezers-main.webp"],
+    fit: "contain",
+    featured: true,
+  },
+
+  {
+    slug: "cuticle-scissors",
+    name: "Cuticle Scissors",
+    category: "instruments",
+    type: "Cuticle scissors",
+    description: "A fine curved tip for precise cuticle and hangnail trimming.",
+    options: NAIL_OPTIONS,
+    moq: MOQ,
+    images: ["/images/instruments/cuticle-scissors-main.webp"],
+    fit: "contain",
+    featured: true,
+  },
+  {
+    slug: "nail-nippers",
+    name: "Nail Nippers",
+    category: "instruments",
+    type: "Nippers",
+    description: "Stainless nail nippers with a double spring for thick and ingrown nails. A sharp, clean cut tip to tip.",
+    options: NAIL_OPTIONS,
+    moq: MOQ,
+    images: ["/images/instruments/nail-nippers-main.webp"],
     fit: "contain",
     featured: true,
   },

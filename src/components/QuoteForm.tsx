@@ -26,12 +26,6 @@ function Field({ label, error, children, optional }: { label: string; error?: st
 
 const initial: QuoteState = { status: "idle" };
 
-/** Made to order, no product page yet (no real photos). Sent to us inside the message text. */
-const MADE_TO_ORDER = [
-  { value: "mto:cuticle-scissors", label: "Cuticle scissors (made to order, photos on request)" },
-  { value: "mto:nail-nippers", label: "Cuticle & nail nippers (made to order, photos on request)" },
-];
-
 export default function QuoteForm({
   lines,
   products,
@@ -43,16 +37,7 @@ export default function QuoteForm({
 }) {
   const params = useSearchParams();
   const preset = products.find((p) => p.slug === params.get("product"));
-  const [state, formAction, pending] = useActionState(submitQuote, initial);
-  // Made-to-order picks have no product page: move them into the message so the email still says what was asked for.
-  const action = (fd: FormData) => {
-    const pick = MADE_TO_ORDER.find((m) => m.value === fd.get("product"));
-    if (pick) {
-      fd.set("product", "");
-      fd.set("message", `Interested in: ${pick.label.split(" (")[0]}\n\n${String(fd.get("message") ?? "")}`.trim());
-    }
-    return formAction(fd);
-  };
+  const [state, action, pending] = useActionState(submitQuote, initial);
   const [line, setLine] = useState(preset?.category ?? (lines.length === 1 ? lines[0].slug : ""));
   const [product, setProduct] = useState(preset?.slug ?? "");
   const v = state.values ?? {};
@@ -146,7 +131,6 @@ export default function QuoteForm({
           >
             <option value="">Not sure yet / other</option>
             {visible.map((p) => <option key={p.slug} value={p.slug}>{p.name}</option>)}
-            {MADE_TO_ORDER.map((m) => <option key={m.value} value={m.value}>{m.label}</option>)}
           </select>
         </Field>
       </div>

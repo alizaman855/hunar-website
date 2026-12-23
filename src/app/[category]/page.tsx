@@ -43,13 +43,9 @@ export default async function CategoryPage({ params }: { params: Promise<Params>
       <section className="py-12 md:py-16">
         <Container>
           <ProductBrowser products={products} filters={c.filters} />
-          {c.slug === "instruments" ? (
-            <p className="mt-12 text-sm text-mute">
-              Also made to order: cuticle scissors, cuticle &amp; nail nippers (photos on request). {PRICING_NOTE}.
-            </p>
-          ) : (
-            <p className="mt-12 text-sm text-mute">Also made to order: {c.range.join(", ").toLowerCase()}.</p>
-          )}
+          <p className="mt-12 text-sm text-mute">
+            {c.slug === "instruments" ? `${PRICING_NOTE}.` : `Also made to order: ${c.range.join(", ").toLowerCase()}.`}
+          </p>
         </Container>
       </section>
       {c.slug === "instruments" && <InstrumentsPrivateLabel />}
