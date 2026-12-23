@@ -25,7 +25,7 @@ export default function Gallery({ images, name, fit }: { images: Img[]; name: st
   };
 
   return (
-    <div className="md:grid md:grid-cols-[88px_minmax(0,1fr)] md:gap-4">
+    <div className={images.length > 1 ? "md:grid md:grid-cols-[88px_minmax(0,1fr)] md:gap-4" : ""}>
       {images.length > 1 && (
         <div className="hidden md:flex md:flex-col gap-3 order-first">
           {images.map((im, i) => (
