@@ -13,7 +13,7 @@ export type QuoteState = {
   values?: Record<string, string>;
 };
 
-export const MAX_LOGO_BYTES = 4 * 1024 * 1024; // Vercel caps serverless request bodies at ~4.5 MB
+const MAX_LOGO_BYTES = 4 * 1024 * 1024; // Vercel caps serverless request bodies at ~4.5 MB
 const ALLOWED_LOGO_EXT = ["png", "jpg", "jpeg", "svg", "pdf", "ai", "eps", "webp"];
 
 // Best-effort in-memory rate limit (per server instance): 3 requests / 10 min / IP.
