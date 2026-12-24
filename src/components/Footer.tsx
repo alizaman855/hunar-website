@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle } from "lucide-react";
 import Logo from "./Logo";
+import { CookieSettingsButton } from "./Analytics";
 import { InstagramIcon } from "./Icons";
 import { categories } from "@/data/categories";
 import { CTA_LABEL, SITE } from "@/data/site";
@@ -56,7 +57,11 @@ export default function Footer() {
       <div className="border-t border-white/15">
         <div className="mx-auto max-w-7xl px-4 md:px-8 py-6 text-xs text-white/50 flex flex-col sm:flex-row justify-between gap-2">
           <span>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</span>
-          <span className="uppercase tracking-[0.08em]">Handcrafted in Sialkot</span>
+          <span className="flex items-center gap-5">
+            <Link href="/privacy" className="hover:text-white">Privacy</Link>
+            <CookieSettingsButton className="hover:text-white" />
+            <span className="uppercase tracking-[0.08em]">Handcrafted in Sialkot</span>
+          </span>
         </div>
       </div>
     </footer>

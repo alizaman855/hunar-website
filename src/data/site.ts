@@ -34,6 +34,9 @@ export function whatsappLink(message: string) {
 /** Real photo used for social sharing. */
 export const DEFAULT_OG_IMAGE = "/images/instruments/black-fiber-tip-lash-tweezer-set-box.webp";
 
+/** Google Analytics 4 measurement ID. */
+export const GA_ID = "G-TYR7XFWJY5";
+
 export const CTA_LABEL = "Request catalogue & pricing";
 export const PRICING_NOTE = "Catalogue and pricing on request";
 export const MOQ_TEXT = "50 pieces, mixed styles allowed";

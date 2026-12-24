@@ -12,6 +12,7 @@ const PAGES: { path: string; updated: string; priority: number }[] = [
   { path: "/about", updated: "2026-12-24", priority: 0.7 },
   { path: "/quote", updated: "2026-12-23", priority: 0.7 },
   { path: "/contact", updated: "2026-12-24", priority: 0.7 },
+  { path: "/privacy", updated: "2026-12-24", priority: 0.3 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

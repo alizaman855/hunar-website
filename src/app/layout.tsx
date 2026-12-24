@@ -5,7 +5,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import JsonLd from "@/components/JsonLd";
-import { DEFAULT_OG_IMAGE, NAV, SITE } from "@/data/site";
+import Analytics from "@/components/Analytics";
+import { DEFAULT_OG_IMAGE, GA_ID, NAV, SITE } from "@/data/site";
 
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
 
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="flex-1">{children}</main>
         <Footer />
         <WhatsAppFloat />
+        <Analytics gaId={GA_ID} />
       </body>
     </html>
   );

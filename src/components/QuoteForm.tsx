@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { CheckCircle2 } from "lucide-react";
 import { submitQuote, type QuoteState } from "@/app/quote/actions";
+import { trackEvent } from "@/lib/analytics";
 import { countries, priorityCountries } from "@/data/countries";
 
 type Opt = { slug: string; name: string; category: string };
@@ -40,6 +41,14 @@ export default function QuoteForm({
   const [state, action, pending] = useActionState(submitQuote, initial);
   const [line, setLine] = useState(preset?.category ?? (lines.length === 1 ? lines[0].slug : ""));
   const [product, setProduct] = useState(preset?.slug ?? "");
+  const leadSent = useRef(false);
+  // One "generate_lead" per successful submit. Only the product slug and line are sent, never form text.
+  useEffect(() => {
+    if (state.status === "success" && !leadSent.current) {
+      leadSent.current = true;
+      trackEvent("generate_lead", { product: product || "none", line: line || "none" });
+    }
+  }, [state.status, product, line]);
   const v = state.values ?? {};
   const e = state.fieldErrors ?? {};
 
