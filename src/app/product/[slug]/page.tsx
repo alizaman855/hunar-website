@@ -23,7 +23,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const p = getProduct((await params).slug);
   if (!p) return {};
-  const title = `${p.name} | Private Label | Hunar Sialkot`;
+  const title = `${p.name} | Private Label | Hunar Instruments`;
   const description = `${p.description} Made in Sialkot, Pakistan. Your logo laser-engraved, MOQ 50 pieces, samples on request, worldwide shipping.`.slice(0, 300);
   return {
     title,
@@ -50,8 +50,8 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
     category: product.type,
     image: product.images.map((i) => `${SITE.url}${i}`),
     url,
-    brand: { "@type": "Brand", name: "Hunar" },
-    manufacturer: { "@type": "Organization", name: "Hunar", url: SITE.url },
+    brand: { "@type": "Brand", name: SITE.name },
+    manufacturer: { "@type": "Organization", name: SITE.name, url: SITE.url },
   };
 
   const waMessage = `Hi Hunar, I'm interested in "${product.name}" (${url}). Could you share the catalogue, pricing and custom branding details?`;

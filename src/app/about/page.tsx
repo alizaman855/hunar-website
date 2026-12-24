@@ -4,7 +4,7 @@ import { Container, PageBanner, SectionHeading } from "@/components/Section";
 import { CTA_LABEL, DEFAULT_OG_IMAGE, MOQ_TEXT } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "About Hunar | Manufacturer in Sialkot, Pakistan",
+  title: "About Hunar Instruments | Manufacturer in Sialkot, Pakistan",
   description:
     "Hunar makes private-label lash tweezers, brow tweezers, cuticle scissors and nippers in Sialkot, Pakistan, where most of the world's professional beauty instruments are made.",
   alternates: { canonical: "/about" },

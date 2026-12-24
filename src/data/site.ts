@@ -17,7 +17,7 @@ const INSTAGRAM_ALL = [
 ] as const;
 
 export const SITE = {
-  name: "Hunar",
+  name: "Hunar Instruments",
   legalName: "Hunar Sialkot",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://hunarsialkot.com",
   email: "sales@hunarsialkot.com",

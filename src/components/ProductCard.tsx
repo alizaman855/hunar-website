@@ -17,7 +17,7 @@ export default function ProductCard({ product, priority = false }: { product: Pr
         {second && (
           <AppImage
             img={second}
-            alt=""
+            alt={`${product.name}, second view`}
             sizes="(min-width: 1024px) 25vw, 50vw"
             className={`absolute inset-0 h-full w-full ${fitClass(product.fit, 1)} bg-white opacity-0 transition-opacity duration-300 group-hover:opacity-100`}
           />

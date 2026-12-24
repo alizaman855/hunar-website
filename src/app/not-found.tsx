@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ButtonLink } from "@/components/Button";
 import { Container } from "@/components/Section";
 
-export const metadata: Metadata = { title: "Page not found | Hunar Sialkot", robots: { index: false } };
+export const metadata: Metadata = { title: "Page not found | Hunar Instruments", robots: { index: false } };
 
 export default function NotFound() {
   return (

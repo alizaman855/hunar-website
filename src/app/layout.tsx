@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "Hunar makes private-label lash tweezers, brow tweezers, cuticle scissors and nippers in Sialkot, Pakistan. Japanese stainless steel, your logo laser-engraved, MOQ 50 pieces, worldwide shipping.",
   openGraph: {
     type: "website",
-    siteName: "Hunar Sialkot",
+    siteName: SITE.name,
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: { card: "summary_large_image" },
@@ -28,7 +28,8 @@ export const viewport: Viewport = { themeColor: "#ffffff" };
 const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Hunar",
+  name: SITE.name,
+  alternateName: "Hunar",
   legalName: "Hunar Sialkot",
   url: SITE.url,
   email: SITE.email,

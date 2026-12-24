@@ -55,7 +55,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/15">
         <div className="mx-auto max-w-7xl px-4 md:px-8 py-6 text-xs text-white/50 flex flex-col sm:flex-row justify-between gap-2">
-          <span>© {new Date().getFullYear()} Hunar. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</span>
           <span className="uppercase tracking-[0.08em]">Handcrafted in Sialkot</span>
         </div>
       </div>

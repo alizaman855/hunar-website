@@ -61,7 +61,7 @@ export const allCategories: Category[] = [
       "Isolation, L-shape, volume and fiber-tip lash tweezers, slanted and pointed brow tweezers, cuticle scissors and nippers. Japanese stainless steel, hand-finished and tested piece by piece, with your logo laser-engraved.",
     tileText: "Lash & brow tweezers, nail tools",
     bannerAlt: "Hunar lash and brow tweezers",
-    metaTitle: "Private Label Lash & Brow Tweezers and Cuticle Nippers | Hunar Instruments, Sialkot",
+    metaTitle: "Lash Tweezers, Brow Tweezers & Nippers Catalogue | Hunar Instruments",
     metaDescription:
       "Private-label lash tweezers, brow tweezers, cuticle scissors and nippers made in Sialkot, Pakistan. Laser-engraved logo, pouch included, MOQ 50 pieces, samples on request.",
     featuredTitle: "Lash & brow tweezers",

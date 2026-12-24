@@ -5,7 +5,7 @@ import { Container, PageBanner, SectionHeading } from "@/components/Section";
 import { CTA_LABEL, DEFAULT_OG_IMAGE, MOQ_TEXT } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Private Label Manufacturing from Sialkot | Hunar Sialkot",
+  title: "Private Label Manufacturing from Sialkot | Hunar Instruments",
   description:
     "How private label works at Hunar: send your logo, approve a sample, then production and worldwide shipping. Laser-engraved logo, pouch included, branded boxes on request. MOQ 50 pieces.",
   alternates: { canonical: "/private-label" },

@@ -6,8 +6,8 @@ import { InstagramIcon } from "@/components/Icons";
 import { CTA_LABEL, SITE } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Contact Hunar | Sialkot, Pakistan",
-  description: "Contact Hunar Sialkot by email, WhatsApp or Instagram for private-label lash tweezers, brow tweezers and nail tools.",
+  title: "Contact Hunar Instruments | Sialkot, Pakistan",
+  description: "Contact Hunar Instruments by email, WhatsApp or Instagram for private-label lash tweezers, brow tweezers and nail tools.",
   alternates: { canonical: "/contact" },
 };
 
